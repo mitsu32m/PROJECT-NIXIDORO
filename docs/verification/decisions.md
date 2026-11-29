@@ -1,6 +1,6 @@
 # Decision register — proposed vs verified
 
-Updated 2026-11-28 JST. This is a summary of prior project design documents, **not an engineering release approval**.
+Updated 2026-11-29 JST. This is a summary of prior project design documents, **not an engineering release approval**.
 
 | ID | Subject | Current state | Rationale / evidence | Reopen condition |
 |---|---|---|---|---|
@@ -154,3 +154,17 @@ B21:02/B13:02 scoped-reviewed by C-029, newB08:56 deferred. D-029 complete revie
 | D-032 | Work013 directSYS+separateVCCbias comparison lacked VTRANS lower bound | **ADOPTED supply-boundary analysis requirement; ordinary direct1S+VCC-onlybias unsupported** | ADI3751fd p7 explicitlyVTRANS>=4.75V, alsoVCC>=4.75V. WorkrawPDFp7 independentlyconfirmed; actual5Vtolerance/ripple/drop/transient/startup must meetboth. Separatecoldstart/running/bias/transformersupply, no target change |
 
 NewB21:03 lowVIN screen andWork LM5155 source interpretation remain PENDING C REVIEW. TIRevE Aug2023 BIAS=VCC2.97–16V is distinct from internalregulator3.5–45V; noqualifiedflyback/FET/magnetics. LT8301 catalog1.2A notguaranteed currentlimit; no formalpart rejection/adoption. D-030 correction retained, C-030 directRSrawhash verification deferred; D-029 complete review pending. All safety andbudget holds remain.
+
+
+
+## 2026-11-29 — WORK-INT-016 current-plane and loss ledger
+
+[WORK-INT-016](2026-11-29-2203-JST-WORK-INT-016-linear-path-and-current-ledger.md) accepts C-031 scope; no hardware/currentmode/specification approval.
+
+| ID | Previous state | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-033 | Signedcurrent requirement did not explicitly supersede ideal0.624A supplement proxy | **ADOPTED analysis requirement: actualSYS KCL and branchloss/referenceplanes** | Old0.624A cannot sizeactualsupplement. ASSUMED3VSYS/eta.75/.475Aactualpath gives.982778Abattery;notmeasured. Signedcharge/cap/internalcurrents andIN vsBATFET losses separate,no doublecount. Added.950Winputloss counterexample pendingC |
+| D-034 | LT8301 catalog1.2A conditionalscreen pendingC | **C-031 scoped-reviewed conditionalfulltargetdeprioritization;lowerloadalternative** | RevB p3maximumlimit1.2/1.375/1.55A default5V;1.2notuniversalmax. Fullyresetsteady3V/extrapolated1.55/D<=1 magneticpower<=2.325W ideal;notguaranteed3V/faultbound or universalpartrejection |
+| D-004 | Existingcomparisoncandidates | **LM5155/51 andLT8301 lowerload comparison added; nohardwareadoption** | C-031 onlysource/conditionalmath. Actualcoldstart/gatedrive/FET/transformer/RMS/heat/OVP/supplycost needed;LT8302 remains unresolved |
+
+BQ500mA limitminimum450mA is notminimumdelivery;SYS4.5V/accuracy/RON guaranteedconditions cannot becomeallmodehighcurrentproof. USB-onlyfulltargetinfeasibility retained. Lowerload research is notapprovedreducedmode. Targets/budget/thermal/stop/PCB locks unchanged.

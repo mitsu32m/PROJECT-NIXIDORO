@@ -1,8 +1,18 @@
 # Handoff — PROJECT-NIXIDORO
 
-Current snapshot: **2026-11-28 22:03 JST**. Examined live HEAD: **430e259e55fae51aacdc7b8663077f1da73fdc76**. 前回Work保存21a794a5a9353e2a837fc9c3eeb111876b209b98から2commit/C-030+B21:03。毎回live HEADを正本として確認。
+Current snapshot: **2026-11-29 22:03 JST**. Examined live HEAD: **9f160dee3974efcfdab2a6a2f7ce1dcb051cb02c**. 朝のWork保存ceb2926880ecac4157bf770bdca0aeb5727bab22から2commit/B17:02+C-031。毎回live HEADを正本確認。
 
 ## Current Work decision package
+
+[WORK-INT-016](2026-11-29-2203-JST-WORK-INT-016-linear-path-and-current-ledger.md) integrates C-031 current-plane correction. **NOT ORDER-READY / no formal Claim / no hardware adoption.**
+- D-033: linear input path uses actualSYS node KCL, signedBAT(discharge+), actualcharge and transientcap current; USBwatts difference is notbatterycurrent. Old0.624A is idealpower-plane proxy only; ASSUMEDSYS3V/eta.75/HV3.28W/actualIinpath.475A givesIbat.982778A,notpredictedoperatingpoint. Inputlinear loss in same assumed5V→3V case≈.950W, notJT prediction; newWork example pendingC.
+- BQprimaryRevB tables/SYS4.5V±2%@100ohm,limit450/475/498mA, BATFET115/140mohm@4.5V400mA independentlychecked; notfullload/lowcellguarantees. Charge reducedbeforeunregulatedsupplement; nocharge doublecount or fixed4.5V in supplement.
+- C-031 scopes Blinear andBlowVIN sources/arithmetic;LM5155/51 comparison only,LT8301 fulltargetdeprioritized underfullyreset3V extrapolation,lowerloadalternative retained.1.2A is tableMIN ofmaximumlimit,notuniversalmax;defaultVIN5V1.2/1.375/1.55A. LT8302 stillunverified. Researchnodesonly, no actualpair.
+- ExistingLT3751 VCC/VTRANS4.75Vgate preserved. D-029 andRSrawhash independentreview deferred;old150uA/95Vclaim withdrawn. Cell/NTC,actualIN12B/neon,HVstop/discharge,5Vstartup,PCB/PETG/UI locks remain.
+- NextA:#8/#9/#6 actualSYS/Iinpath/signedBAT/charge/transients andbranchloss/thermal/faultbounds. B:#2/#4/#7 exactFET/rectifier/magnetics1pair andlandedstagedBOM. C:newWorkKCL/.950Wboundary,D-029,RSrawhash. No repeatedhypotheticaltablesasprogress.
+- Initial40k/reserve10k/total50k UNPROVEN;12/01design/12/15initialdecisionpackage proposedbeforeJan2027deadline, notauthorization.
+
+## Previous Work014 package (review/current-proxy scope superseded above)
 
 [WORK-INT-014](2026-11-28-2203-JST-WORK-INT-014-dual-supply-and-low-vin-gates.md) integrates C-030 supply correction; hardware remains **NOT ORDER-READY**, no formal Claim.
 - **D-031:** LT3751+DA2033 now C-030 scoped-reviewed comparison candidate only. Manufacturer compatibility/peak L test/one-minute isolation not continuous thermal/working-voltage proof. Alternative node added, not adopted hardware.
@@ -73,7 +83,7 @@ Pico2/RTC/OLED/UIの提案baseline保持。OE/BLは絶縁ではない。reverse 
 
 - **A #6 + #9/#8:** 実比較器/ref/divider/cap/stop/discharge候補1式と保証表、Cmin/Cmax/Etail欠落、無給電/共通return fault matrix。CE/負荷cutの実候補と回路変更要求範囲を文書化。同じ仮定RC表のみを反復しない。
 - **B #7/#2/#10 + #4:** 現行HV磁性部品1個のcontrolled図面/電気/熱/working voltageと国内少量納期/着地価格、又は具体的全候補除外理由。lamp/PCM/holder/NTC assemblyと段階BOM、同一topologyの負荷台帳。
-- **C:** C-030でB08:56/Work013のLT3751/DA2033を限定レビュー済み。次は新B21:03低VINとWork014 LM5155 source scope、D-029/RSrawhash。歴史的backlog UNKNOWN。
+- **C:** C-031でBlinear/BlowVIN出典と仮定算術を限定レビュー済み。次はWork016の明示KCL/.950W境界、D-029/RSrawhash。歴史的backlog UNKNOWN。
 - **Work:** 新MPN/保証/見積/実回路判断がなければ大型再調査せず確認SHAを短く保存。
 
 ## Prototype, budget and owner decisions
@@ -84,6 +94,7 @@ D-014 staged LV-first planning retained; no purchase/test authorization. 11/15�
 ## Historical evidence
 
 [INT-003](2026-11-19-work-integration-003.md), [INT-002](2026-11-18-work-integration-002.md), [INT-001](2026-11-17-work-integration-001.md) retained. INT-003限定Rs/Rp比証明はC-007で数学範囲レビュー済み。旧handoffはGit履歴に保持。旧schedule観測を現在の実行能力としない。本統合でautomation照会/変更なし。
+
 
 
 
