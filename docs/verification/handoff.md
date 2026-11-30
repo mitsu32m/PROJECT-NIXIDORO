@@ -1,8 +1,17 @@
 # Handoff — PROJECT-NIXIDORO
 
-Current snapshot: **2026-11-29 22:03 JST**. Examined live HEAD: **9f160dee3974efcfdab2a6a2f7ce1dcb051cb02c**. 朝のWork保存ceb2926880ecac4157bf770bdca0aeb5727bab22から2commit/B17:02+C-031。毎回live HEADを正本確認。
+Current snapshot: **2026-11-30 09:56 JST**. Examined live HEAD: **c3db992b3e9e9a9610e8e5d2b64a5bb1c7fda17f**. 前回Work保存61e0868a9ea288d634dac0dfe8b82dc81739f047から2commit、新B2件のみ。毎回live HEADを正本確認。
 
 ## Current Work decision package
+
+[WORK-INT-017](2026-11-30-0956-JST-WORK-INT-017-rectifier-conditions-and-prototype-holds.md): 新B00:55/08:56の整流候補を限定確認。**NOT ORDER-READY / no formal Claim / no hardware adoption.** 最新CはC-031のまま、新B全体はC待ち。
+- D-035: STTH1R06U(SMB)候補のST Rev5表条件を直接PDF p2/p3で独立確認。600V絶対最大、IFavg1A@Tc135°C/duty0.5、25K/Wはjunction-to-lead、trr25nsは指定試験限定。別条件max45ns。実波形・総損失・筐体温度は未証明。
+- ASSUMED IFavg16mA/IFRMS80mAの導通式18.208mWは再計算一致、総損失／実測ではない。実低VGS FET＋連続磁性部品＋整流の組が未完成。キャッシュ在庫価格は現行見積でない。A/U suffix状態を転用しない。
+- A:#8/#9/#6 実SYS/signedBAT/charge/分岐熱と停止エネルギー。B:#2/#7具体的一組＋セル一式＋段階別税込送料BOM。C:新B2件、Work016 KCL/.950W、D-029、RS raw hash。既レビューの一律再調査不要。
+- 初回40k/予備10k/総額50k UNPROVEN。12/01設計／12/15初回判断パッケージは既存提案日、購入承認なし。ツリー36node/55edgeの状態依存を維持。
+
+## Previous Work016 package (current-plane baseline retained)
+
 
 [WORK-INT-016](2026-11-29-2203-JST-WORK-INT-016-linear-path-and-current-ledger.md) integrates C-031 current-plane correction. **NOT ORDER-READY / no formal Claim / no hardware adoption.**
 - D-033: linear input path uses actualSYS node KCL, signedBAT(discharge+), actualcharge and transientcap current; USBwatts difference is notbatterycurrent. Old0.624A is idealpower-plane proxy only; ASSUMEDSYS3V/eta.75/HV3.28W/actualIinpath.475A givesIbat.982778A,notpredictedoperatingpoint. Inputlinear loss in same assumed5V→3V case≈.950W, notJT prediction; newWork example pendingC.
@@ -94,6 +103,7 @@ D-014 staged LV-first planning retained; no purchase/test authorization. 11/15�
 ## Historical evidence
 
 [INT-003](2026-11-19-work-integration-003.md), [INT-002](2026-11-18-work-integration-002.md), [INT-001](2026-11-17-work-integration-001.md) retained. INT-003限定Rs/Rp比証明はC-007で数学範囲レビュー済み。旧handoffはGit履歴に保持。旧schedule観測を現在の実行能力としない。本統合でautomation照会/変更なし。
+
 
 
 

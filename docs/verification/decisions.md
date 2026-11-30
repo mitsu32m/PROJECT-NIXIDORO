@@ -1,6 +1,6 @@
 # Decision register — proposed vs verified
 
-Updated 2026-11-29 JST. This is a summary of prior project design documents, **not an engineering release approval**.
+Updated 2026-11-30 JST. This is a summary of prior project design documents, **not an engineering release approval**.
 
 | ID | Subject | Current state | Rationale / evidence | Reopen condition |
 |---|---|---|---|---|
@@ -168,3 +168,15 @@ NewB21:03 lowVIN screen andWork LM5155 source interpretation remain PENDING C RE
 | D-004 | Existingcomparisoncandidates | **LM5155/51 andLT8301 lowerload comparison added; nohardwareadoption** | C-031 onlysource/conditionalmath. Actualcoldstart/gatedrive/FET/transformer/RMS/heat/OVP/supplycost needed;LT8302 remains unresolved |
 
 BQ500mA limitminimum450mA is notminimumdelivery;SYS4.5V/accuracy/RON guaranteedconditions cannot becomeallmodehighcurrentproof. USB-onlyfulltargetinfeasibility retained. Lowerload research is notapprovedreducedmode. Targets/budget/thermal/stop/PCB locks unchanged.
+
+
+
+## 2026-11-30 — WORK-INT-017 rectifier conditions
+
+[WORK-INT-017](2026-11-30-0956-JST-WORK-INT-017-rectifier-conditions-and-prototype-holds.md); C-031の既レビュー範囲を維持。新B2件全体はC待ち、旧成果を保持。
+
+| ID | Previous state | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-035 | B新規STTH1R06U整流候補未統合 | **一次資料条件の部分確認／採用HOLD・C待ち** | ST Rev5 p2/p3直接取得・描画確認。600V最大定格、1A@TC135°C/duty0.5、25K/W junction-to-lead、25ns特定試験／別条件max45ns。実波形・逆回復/容量損失・基板熱・故障逆電圧が未確定。18.208mWは仮定導通例のみ。キャッシュ価格在庫・suffix状態は現行見積／適合証明でない |
+
+これは部品採用や新たな方式棄却ではない。D-033/034、全目標、停止・放電・温度・費用ゲートを維持。初回40k/予備10k/総額50k未証明。
