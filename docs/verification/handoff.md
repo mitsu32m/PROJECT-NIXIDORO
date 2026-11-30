@@ -1,8 +1,16 @@
 # Handoff — PROJECT-NIXIDORO
 
-Current snapshot: **2026-11-30 09:56 JST**. Examined live HEAD: **c3db992b3e9e9a9610e8e5d2b64a5bb1c7fda17f**. 前回Work保存61e0868a9ea288d634dac0dfe8b82dc81739f047から2commit、新B2件のみ。毎回live HEADを正本確認。
+Current snapshot: **2026-11-30 22:05 JST**. Examined live HEAD: **e1295f5295a359b9c57eb13e02060bc6378e59e4**. 朝のWork保存62351c2c02c3ab773648e3ab808c5c66e32e1a5eから3commit、新B2件+C21:00のみ。毎回live HEADを正本確認。
 
 ## Current Work decision package
+
+[WORK-INT-018](2026-11-30-2205-JST-WORK-INT-018-cj5143-dedup-and-fet-conditions.md): C21:00のCJ5143重複整理を統合。**NOT ORDER-READY / no formal Claim / no hardware adoption.**
+- D-022: CJの連続熱/working-voltage不足はWork005既出。YAML/Mermaid表題をcapacitor-charging transformer comparison candidateへ訂正、alternative/依存維持。再カタログ確認を新方式成果としない。
+- D-036: B12:58 AO3400AはC対象外。Workが公式Rev3.1 July2023 PDF p2を直接描画確認、RDS(on)max48mΩ@2.5V/3A/TJ25°C、125°Cの38mΩ行は10V/5.7A。低VGS高温保証へ転用しない。実VGS/VDS/熱/磁性部品不足で採用HOLD、追加PDF解釈もC待ち。整流D-035もC待ち。
+- A:#8/#9/#6 セル/充電禁止とBAT-only温度停止・分岐熱・OVP/エネルギー。B:#2/#7新しい連続磁性根拠か代替一組＋セル一式/段階別着地BOM。C:実保護/セル根拠優先、FET/整流関連バッチ、Work016/D-029/RS raw未完を維持。
+- 初回40k/予備10k/総額50k UNPROVEN。明日12/01設計/12/15初回判断packageは既存提案日、承認なし。36node/55edge、全安全ロック維持。
+
+## Previous Work017 package (historical review snapshot)
 
 [WORK-INT-017](2026-11-30-0956-JST-WORK-INT-017-rectifier-conditions-and-prototype-holds.md): 新B00:55/08:56の整流候補を限定確認。**NOT ORDER-READY / no formal Claim / no hardware adoption.** 最新CはC-031のまま、新B全体はC待ち。
 - D-035: STTH1R06U(SMB)候補のST Rev5表条件を直接PDF p2/p3で独立確認。600V絶対最大、IFavg1A@Tc135°C/duty0.5、25K/Wはjunction-to-lead、trr25nsは指定試験限定。別条件max45ns。実波形・総損失・筐体温度は未証明。

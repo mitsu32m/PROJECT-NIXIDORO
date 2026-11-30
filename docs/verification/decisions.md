@@ -180,3 +180,15 @@ BQ500mA limitminimum450mA is notminimumdelivery;SYS4.5V/accuracy/RON guaranteedc
 | D-035 | B新規STTH1R06U整流候補未統合 | **一次資料条件の部分確認／採用HOLD・C待ち** | ST Rev5 p2/p3直接取得・描画確認。600V最大定格、1A@TC135°C/duty0.5、25K/W junction-to-lead、25ns特定試験／別条件max45ns。実波形・逆回復/容量損失・基板熱・故障逆電圧が未確定。18.208mWは仮定導通例のみ。キャッシュ価格在庫・suffix状態は現行見積／適合証明でない |
 
 これは部品採用や新たな方式棄却ではない。D-033/034、全目標、停止・放電・温度・費用ゲートを維持。初回40k/予備10k/総額50k未証明。
+
+
+## 2026-11-30 evening — WORK-INT-018 evidence deduplication
+
+[WORK-INT-018](2026-11-30-2205-JST-WORK-INT-018-cj5143-dedup-and-fet-conditions.md); [C21:00](2026-11-30-2100-JST-C-REVIEW-cj5143-evidence-dedup.md)のB17:02限定レビューを受ける。旧成果・候補・不採用範囲を保持。
+
+| ID | Previous state | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-022 | CJ continuous表題、連続適格BLOCKED | **既存解析要件維持／表題のみ修正** | C21:00もWork005で既出と確認。HV-CJ5143表題をcapacitor-charging transformer comparison candidateへ。alternative/依存不変、連続熱/動作絶縁はUNKNOWN。新方式成立／棄却とは数えない |
+| D-036 | B12:58 AO3400Aカタログ候補、C未レビュー | **一次PDF条件の部分確認／実採用HOLD・C待ち** | 公式Rev3.1 July2023 p2:48mΩmax@VGS2.5V/ID3A/TJ25°C。125°C38mΩ行は10V/5.7Aで低VGSのhot保証でない。実VGS・VDS30V余裕・切替損失・基板熱・磁性部品不足。部分セットをHV一組としない |
+
+C21:00はFET/整流、D-029、Work016例、RS rawを完了したレビューではない。D-035待ち状態、全目標・保護・予算ゲートを維持。
