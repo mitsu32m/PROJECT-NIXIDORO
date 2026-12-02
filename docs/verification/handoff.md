@@ -1,8 +1,16 @@
 # Handoff — PROJECT-NIXIDORO
 
-Current snapshot: **2026-11-30 22:05 JST**. Examined live HEAD: **e1295f5295a359b9c57eb13e02060bc6378e59e4**. 朝のWork保存62351c2c02c3ab773648e3ab808c5c66e32e1a5eから3commit、新B2件+C21:00のみ。毎回live HEADを正本確認。
+Current snapshot: **2026-12-02 22:04 JST**. Examined live HEAD: **2b628a2839069e495755c14830616aa273b6b7d8**. 朝Work021保存47e1daee2586397a2f5584ed9654b68ab50f0027から1commit、新B LT8302のみ。毎回live HEADを正本確認。
 
 ## Current Work decision package
+
+[WORK-INT-022](2026-12-02-2204-JST-WORK-INT-022-lt8302-table-boundary.md): 最新C11/30 21:00を先に確認、新B12/02 21:02はC対象外。**NOT ORDER-READY / no formal Claim / no hardware adoption.**
+- D-037: LT8302 RevG公式PDF p3を直接描画確認。VIN3–42Vは全温度マークあり。ISW(MAX)3.6/4.5/5.4A min/typ/maxは全温度マークなし、既定VIN5V/TA25°C等。3.6Aは最大制限パラメータのMIN欄、普遍的ピーク上限/3V全温度保証でない。ISW(MIN)0.70/0.87/1.04Aとは別。SW65Vはスパイク込みで下回る実設計が必要。
+- 一次表条件のみ部分確認／実205V回路・連続磁性/熱/最小負荷/無負荷/OVP/費用は未検証。新Bと追加表解釈はC待ち。LT8302の正式候補ノード追加なし。D-035/036、Work016/D-029/RS raw未完を維持。
+- A:#8/#9/#6 実SYS/セル温度停止・独立停止残留。B:#2/#4/#7 実連続トランス/205V検出・無負荷/65V余裕と一組、なければセル一式/段階別LV着地BOM優先。C:新B+p3条件/下界を関連バッチ、実保護優先。
+- 初回40k/予備10k/総額50k UNPROVEN。12/01設計根拠は未完成、12/15初回判断提案とJan2027末期限維持。36node/55edge、安全ロック維持。
+
+## Previous Work018 package (historical review snapshot)
 
 [WORK-INT-018](2026-11-30-2205-JST-WORK-INT-018-cj5143-dedup-and-fet-conditions.md): C21:00のCJ5143重複整理を統合。**NOT ORDER-READY / no formal Claim / no hardware adoption.**
 - D-022: CJの連続熱/working-voltage不足はWork005既出。YAML/Mermaid表題をcapacitor-charging transformer comparison candidateへ訂正、alternative/依存維持。再カタログ確認を新方式成果としない。

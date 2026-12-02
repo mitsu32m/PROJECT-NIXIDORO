@@ -1,7 +1,7 @@
 # PROJECT-NIXIDORO — Research Tech Tree
 
-Status snapshot: **2026-11-30 JST**. Canonical data: [tech-tree.yaml](tech-tree.yaml).
-Evidence: [WORK-INT-018](verification/2026-11-30-2205-JST-WORK-INT-018-cj5143-dedup-and-fet-conditions.md), [WORK-INT-017](verification/2026-11-30-0956-JST-WORK-INT-017-rectifier-conditions-and-prototype-holds.md), [WORK-INT-016](verification/2026-11-29-2203-JST-WORK-INT-016-linear-path-and-current-ledger.md), [WORK-INT-014](verification/2026-11-28-2203-JST-WORK-INT-014-dual-supply-and-low-vin-gates.md), [WORK-INT-013](verification/2026-11-28-1004-JST-WORK-INT-013-rs-reproducibility-and-lt3751-boundary.md), [WORK-INT-012](verification/2026-11-27-2202-JST-WORK-INT-012-cutoff-review-and-rs-source-conflict.md), [WORK-INT-008](verification/2026-11-25-2159-JST-WORK-INT-008-neon-revision-and-lifecycle-gate.md), [WORK-INT-007](verification/2026-11-25-0956-JST-WORK-INT-007-cutoff-energy-and-current-gates.md), [decisions](verification/decisions.md), [open issues](verification/open-issues.md).
+Status snapshot: **2026-12-02 JST**. Canonical data: [tech-tree.yaml](tech-tree.yaml).
+Evidence: [WORK-INT-022](verification/2026-12-02-2204-JST-WORK-INT-022-lt8302-table-boundary.md), [WORK-INT-018](verification/2026-11-30-2205-JST-WORK-INT-018-cj5143-dedup-and-fet-conditions.md), [WORK-INT-017](verification/2026-11-30-0956-JST-WORK-INT-017-rectifier-conditions-and-prototype-holds.md), [WORK-INT-016](verification/2026-11-29-2203-JST-WORK-INT-016-linear-path-and-current-ledger.md), [WORK-INT-014](verification/2026-11-28-2203-JST-WORK-INT-014-dual-supply-and-low-vin-gates.md), [WORK-INT-013](verification/2026-11-28-1004-JST-WORK-INT-013-rs-reproducibility-and-lt3751-boundary.md), [WORK-INT-012](verification/2026-11-27-2202-JST-WORK-INT-012-cutoff-review-and-rs-source-conflict.md), [WORK-INT-008](verification/2026-11-25-2159-JST-WORK-INT-008-neon-revision-and-lifecycle-gate.md), [WORK-INT-007](verification/2026-11-25-0956-JST-WORK-INT-007-cutoff-energy-and-current-gates.md), [decisions](verification/decisions.md), [open issues](verification/open-issues.md).
 
 Views below partition the canonical dependency edges. Repeated IDs denote the same node; all incoming prerequisites apply together, including MILE-02 parts A and B. Alternative nodes are candidates, not adopted hardware. Locked release gates do not prohibit research. No node count implies percentage complete or permission to buy/test/fabricate.
 
@@ -275,3 +275,6 @@ Current landed budget UNKNOWN; initial40k/reserve10k/total50k unproven. Real dra
 
 
 2026-11-30 evening: C21:00の指摘によりHV-CJ5143表題をコンデンサ充電用トランスの比較候補へ訂正。連続適格不足はD-022/Work005既出、alternative・依存維持。AO3400AはPDF条件部分確認のみ／C待ち・実採用HOLD。36ノード／55辺の状態は変更なし。
+
+
+2026-12-02 D-037: LT8302 RevG入力/電流制限の一次表条件を部分確認。新B/Work解釈はC待ち、実205V回路は未検証。正式候補ノード追加なし。HV-001/SYS-001/PROTO-001に根拠追加のみ、36ノード/55辺の状態・依存を維持。

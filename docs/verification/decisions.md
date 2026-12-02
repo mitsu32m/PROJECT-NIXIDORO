@@ -1,6 +1,6 @@
 # Decision register — proposed vs verified
 
-Updated 2026-11-30 JST. This is a summary of prior project design documents, **not an engineering release approval**.
+Updated 2026-12-02 JST. This is a summary of prior project design documents, **not an engineering release approval**.
 
 | ID | Subject | Current state | Rationale / evidence | Reopen condition |
 |---|---|---|---|---|
@@ -192,3 +192,14 @@ BQ500mA limitminimum450mA is notminimumdelivery;SYS4.5V/accuracy/RON guaranteedc
 | D-036 | B12:58 AO3400Aカタログ候補、C未レビュー | **一次PDF条件の部分確認／実採用HOLD・C待ち** | 公式Rev3.1 July2023 p2:48mΩmax@VGS2.5V/ID3A/TJ25°C。125°C38mΩ行は10V/5.7Aで低VGSのhot保証でない。実VGS・VDS30V余裕・切替損失・基板熱・磁性部品不足。部分セットをHV一組としない |
 
 C21:00はFET/整流、D-029、Work016例、RS rawを完了したレビューではない。D-035待ち状態、全目標・保護・予算ゲートを維持。
+
+
+## 2026-12-02 — WORK-INT-022 LT8302 source conditions
+
+[WORK-INT-022](2026-12-02-2204-JST-WORK-INT-022-lt8302-table-boundary.md); 最新Cは新Bを未レビュー。旧成果・候補・限定不採用を保持。
+
+| ID | Previous state | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-037 | LT8302未検証 | **一次PDF条件の部分確認／実回路採用HOLD・C待ち** | RevG p3入力3–42V全温度マークあり。最大電流制限ISW(MAX)3.6/4.5/5.4A min/typ/maxは全温度マークなし、既定5V/TA25°C等。最小パルス制限ISW(MIN)と別。3V/全温度や故障の上限/能力へ外挿不可。SW65Vにはスパイク込み余裕が必要。実磁性/熱/205V検出/無負荷/保護/着地BOM不足 |
+
+3V/eta75%のIpk>=2.915556Aは仮定fully-reset三角波の必要条件下界のみ。十分条件/動作点ではない。C待ちの資料確認を正式部品採用や全負荷方式成立としない。全目標/保護/予算ゲート維持。
