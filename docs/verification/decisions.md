@@ -214,3 +214,15 @@ C21:00はFET/整流、D-029、Work016例、RS rawを完了したレビューで�
 | D-038 | 新B SKU27351調達探索、C限定確認 | **調達追跡HOLD行のみ／DC部品採用BLOCKED** | 同一販売者ページ0.3/0.5mA・1A1/A1A矛盾。管理メーカー資料/ロット/DC電流・始動維持・寿命・着地見積なし、PDF直接403。固定効率仮定の0.492W差は実負荷削減/実BAT電流/接合熱保証でない。AC値と別社品の転用不可 |
 
 C限定レビューを全システム/ハード承認としない。D-035/036/037等の未完、HV目標、比較候補/限定不採用、保護・予算ゲート維持。
+
+
+## 2026-12-03 evening — WORK-INT-024 LV evaluation gate
+
+[WORK-INT-024](2026-12-03-2204-JST-WORK-INT-024-lv-evm-settings-and-ce-supply.md); C21:03の限定レビューとWork独立PDF確認。旧成果・提案・不採用範囲を保持。
+
+| ID | Previous state | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-033 | Work016 .950W例はC待ち | **C21:03算術範囲確認済み／実動作点・熱は未検証** | 同じ仮定SYS3V/実入力経路.475A/eta.75でBAT.982778A、IN損失.950W。容量/aux/chargeと測定面、分岐損失要件維持。過去PENDING記録を保存 |
+| D-039 | 新B/C BQ25185EVM候補 | **製品BOM外・評価専用HOLD／購入・試験BLOCKED** | PDF SLUUCS1直接取得、55°C超警告確認。設定13k/750Ωは現18k/1.2kと異なる。実改版/文書差/18k設定/source-sink設備/費用未完。p7 J4→10k→VIO、SYS-J8-LDO給電とJ8工場未装着を踏まえ、J4装着だけをhigh保証とする読みはCHANGES_REQUESTED／追加Work解釈C待ち |
+
+EVMはセル/独立温度停止/5V/HV/PCB/PETGの製品適格を証明しない。全目標・保護・予算ゲート維持。

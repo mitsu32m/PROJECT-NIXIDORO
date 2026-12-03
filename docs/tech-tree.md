@@ -1,7 +1,7 @@
 # PROJECT-NIXIDORO — Research Tech Tree
 
 Status snapshot: **2026-12-03 JST**. Canonical data: [tech-tree.yaml](tech-tree.yaml).
-Evidence: [WORK-INT-023](verification/2026-12-03-1003-JST-WORK-INT-023-neon-27351-sourcing-hold.md), [WORK-INT-022](verification/2026-12-02-2204-JST-WORK-INT-022-lt8302-table-boundary.md), [WORK-INT-018](verification/2026-11-30-2205-JST-WORK-INT-018-cj5143-dedup-and-fet-conditions.md), [WORK-INT-017](verification/2026-11-30-0956-JST-WORK-INT-017-rectifier-conditions-and-prototype-holds.md), [WORK-INT-016](verification/2026-11-29-2203-JST-WORK-INT-016-linear-path-and-current-ledger.md), [WORK-INT-014](verification/2026-11-28-2203-JST-WORK-INT-014-dual-supply-and-low-vin-gates.md), [WORK-INT-013](verification/2026-11-28-1004-JST-WORK-INT-013-rs-reproducibility-and-lt3751-boundary.md), [WORK-INT-012](verification/2026-11-27-2202-JST-WORK-INT-012-cutoff-review-and-rs-source-conflict.md), [WORK-INT-008](verification/2026-11-25-2159-JST-WORK-INT-008-neon-revision-and-lifecycle-gate.md), [WORK-INT-007](verification/2026-11-25-0956-JST-WORK-INT-007-cutoff-energy-and-current-gates.md), [decisions](verification/decisions.md), [open issues](verification/open-issues.md).
+Evidence: [WORK-INT-024](verification/2026-12-03-2204-JST-WORK-INT-024-lv-evm-settings-and-ce-supply.md), [WORK-INT-023](verification/2026-12-03-1003-JST-WORK-INT-023-neon-27351-sourcing-hold.md), [WORK-INT-022](verification/2026-12-02-2204-JST-WORK-INT-022-lt8302-table-boundary.md), [WORK-INT-018](verification/2026-11-30-2205-JST-WORK-INT-018-cj5143-dedup-and-fet-conditions.md), [WORK-INT-017](verification/2026-11-30-0956-JST-WORK-INT-017-rectifier-conditions-and-prototype-holds.md), [WORK-INT-016](verification/2026-11-29-2203-JST-WORK-INT-016-linear-path-and-current-ledger.md), [WORK-INT-014](verification/2026-11-28-2203-JST-WORK-INT-014-dual-supply-and-low-vin-gates.md), [WORK-INT-013](verification/2026-11-28-1004-JST-WORK-INT-013-rs-reproducibility-and-lt3751-boundary.md), [WORK-INT-012](verification/2026-11-27-2202-JST-WORK-INT-012-cutoff-review-and-rs-source-conflict.md), [WORK-INT-008](verification/2026-11-25-2159-JST-WORK-INT-008-neon-revision-and-lifecycle-gate.md), [WORK-INT-007](verification/2026-11-25-0956-JST-WORK-INT-007-cutoff-energy-and-current-gates.md), [decisions](verification/decisions.md), [open issues](verification/open-issues.md).
 
 Views below partition the canonical dependency edges. Repeated IDs denote the same node; all incoming prerequisites apply together, including MILE-02 parts A and B. Alternative nodes are candidates, not adopted hardware. Locked release gates do not prohibit research. No node count implies percentage complete or permission to buy/test/fabricate.
 
@@ -281,3 +281,6 @@ Current landed budget UNKNOWN; initial40k/reserve10k/total50k unproven. Real dra
 
 
 2026-12-03 D-038: Jameco SKU27351の掲載矛盾をC/Work確認、調達追跡HOLD行のみ、DC採用なし。仮定負荷差を実削減としない。HV-004/SYS-001/PROTO-001/BOM-001根拠追加、36ノード/55辺の状態/依存を維持。
+
+
+2026-12-03 evening D-039: BQ25185EVMは製品BOM外・評価専用HOLD。設定/実改版/双方向設備/費用未確認、J4 highのVIO/J8供給条件は追加C待ち。D-033の仮定.950W例はC21:03算術確認のみ。36ノード/55辺の状態/依存と安全ロックを維持。

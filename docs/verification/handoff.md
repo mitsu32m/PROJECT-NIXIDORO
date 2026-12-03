@@ -1,8 +1,17 @@
 # Handoff — PROJECT-NIXIDORO
 
-Current snapshot: **2026-12-03 10:03 JST**. Examined live HEAD: **8b44983becbf352ac9de101103478de761298d31**. 前回Work022保存a4c931150e4d9ab8688457d4decc502c1a5529a9から2commit、新B/C neon27351のみ。毎回live HEADを正本確認。
+Current snapshot: **2026-12-03 22:04 JST**. Examined live HEAD: **90cd4934bc9c4148952713cfeef94845f26beac3**. 朝Work023保存df3cc437fa95818f073c04d14b7e6ffc1c12a102から2commit、新B/C BQ25185EVMのみ。毎回live HEADを正本確認。
 
 ## Current Work decision package
+
+[WORK-INT-024](2026-12-03-2204-JST-WORK-INT-024-lv-evm-settings-and-ce-supply.md): C21:03を統合、BQ25185EVMは製品BOM外・LV評価専用HOLD。**NOT ORDER-READY / no formal Claim / no purchase or test approval.**
+- D-039: 公式SLUUCS1 PDF直接取得、p1の55°C超警告とp7図面を確認。750Ω/充電例13kΩはプロジェクト18k/1.2kと異なる。図示4並列バンクに公称18kなし、実設定/改版/設備/着地費未確認。
+- Cへの追加条件: J4装着だけでhigh保証とはしない。p7 J4はR1=10k経由VIOへ、VIOのLDO入力はSYS-J8、表ではJ8未装着。VIO供給/無給電/逆給電等未確認。新図面解釈はC待ち、floating低を安全根拠にしない。
+- D-033: Work016の仮定SYS3V/実入力経路.475A/eta.75によるBAT.982778A/入力損失.950WはC21:03算術確認済み。実動作点/総IC熱/接合温度の保証ではない。過去PENDING履歴保持。
+- A:#8/#9/#6 実温度保護・分岐熱・停止残留。B:#7/#4 実改版/設定/双方向模擬器等の実在設備と費用/段階LV BOM。C:p7 VIO/J8/J4と18k限定判断、実保護優先。D-035/036/037/D-029/RS raw未完維持。
+- 初回40k/予備10k/総額50k UNPROVEN。EVM/設備費不明、12/15判断提案/Jan2027末期限維持。36node/55edge、全安全ロック維持。
+
+## Previous Work023 package (historical review snapshot)
 
 [WORK-INT-023](2026-12-03-1003-JST-WORK-INT-023-neon-27351-sourcing-hold.md): C12/03 08:55を統合、Jameco SKU27351は調達追跡用HOLD行のみ。**NOT ORDER-READY / no formal Claim / no hardware adoption.**
 - D-038: 同一ページ0.3/0.5mA・1A1/A1A矛盾を独立再確認。リンクPDFはweb取得不可/直接HTTP403。メーカーDC改版/納入ロット/寿命不明。VCC等と同一視しない。San Guang AC文脈の既出資料もDCへ転用不可。
