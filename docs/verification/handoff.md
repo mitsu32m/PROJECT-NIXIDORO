@@ -1,8 +1,16 @@
 # Handoff — PROJECT-NIXIDORO
 
-Current snapshot: **2026-12-02 22:04 JST**. Examined live HEAD: **2b628a2839069e495755c14830616aa273b6b7d8**. 朝Work021保存47e1daee2586397a2f5584ed9654b68ab50f0027から1commit、新B LT8302のみ。毎回live HEADを正本確認。
+Current snapshot: **2026-12-03 10:03 JST**. Examined live HEAD: **8b44983becbf352ac9de101103478de761298d31**. 前回Work022保存a4c931150e4d9ab8688457d4decc502c1a5529a9から2commit、新B/C neon27351のみ。毎回live HEADを正本確認。
 
 ## Current Work decision package
+
+[WORK-INT-023](2026-12-03-1003-JST-WORK-INT-023-neon-27351-sourcing-hold.md): C12/03 08:55を統合、Jameco SKU27351は調達追跡用HOLD行のみ。**NOT ORDER-READY / no formal Claim / no hardware adoption.**
+- D-038: 同一ページ0.3/0.5mA・1A1/A1A矛盾を独立再確認。リンクPDFはweb取得不可/直接HTTP403。メーカーDC改版/納入ロット/寿命不明。VCC等と同一視しない。San Guang AC文脈の既出資料もDCへ転用不可。
+- Cの0.492W負荷差等は固定効率・12枝仮定の算術のみ。SYS4.5Vも仮定で、実BAT電流/正味充電/IC熱にしない。表示在庫やUSD5.88小計は着地見積/適格証明でない。
+- A:#8/#9/#6 実温度保護/分岐熱/停止残留。B:#4/#7/#2 DC/ロット証拠待ち、実磁性一組かセル一式/段階別LV着地BOM優先。C:実保護/セル根拠優先、D-035/036/037・Work016/D-029/RS raw未完を維持。
+- 初回40k/予備10k/総額50k UNPROVEN。12/15判断提案/Jan2027末期限維持。36node/55edge、採否/依存/全安全ロック維持。
+
+## Previous Work022 package (historical review snapshot)
 
 [WORK-INT-022](2026-12-02-2204-JST-WORK-INT-022-lt8302-table-boundary.md): 最新C11/30 21:00を先に確認、新B12/02 21:02はC対象外。**NOT ORDER-READY / no formal Claim / no hardware adoption.**
 - D-037: LT8302 RevG公式PDF p3を直接描画確認。VIN3–42Vは全温度マークあり。ISW(MAX)3.6/4.5/5.4A min/typ/maxは全温度マークなし、既定VIN5V/TA25°C等。3.6Aは最大制限パラメータのMIN欄、普遍的ピーク上限/3V全温度保証でない。ISW(MIN)0.70/0.87/1.04Aとは別。SW65Vはスパイク込みで下回る実設計が必要。

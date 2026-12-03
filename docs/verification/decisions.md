@@ -1,6 +1,6 @@
 # Decision register — proposed vs verified
 
-Updated 2026-12-02 JST. This is a summary of prior project design documents, **not an engineering release approval**.
+Updated 2026-12-03 JST. This is a summary of prior project design documents, **not an engineering release approval**.
 
 | ID | Subject | Current state | Rationale / evidence | Reopen condition |
 |---|---|---|---|---|
@@ -203,3 +203,14 @@ C21:00はFET/整流、D-029、Work016例、RS rawを完了したレビューで�
 | D-037 | LT8302未検証 | **一次PDF条件の部分確認／実回路採用HOLD・C待ち** | RevG p3入力3–42V全温度マークあり。最大電流制限ISW(MAX)3.6/4.5/5.4A min/typ/maxは全温度マークなし、既定5V/TA25°C等。最小パルス制限ISW(MIN)と別。3V/全温度や故障の上限/能力へ外挿不可。SW65Vにはスパイク込み余裕が必要。実磁性/熱/205V検出/無負荷/保護/着地BOM不足 |
 
 3V/eta75%のIpk>=2.915556Aは仮定fully-reset三角波の必要条件下界のみ。十分条件/動作点ではない。C待ちの資料確認を正式部品採用や全負荷方式成立としない。全目標/保護/予算ゲート維持。
+
+
+## 2026-12-03 — WORK-INT-023 SKU27351 sourcing hold
+
+[WORK-INT-023](2026-12-03-1003-JST-WORK-INT-023-neon-27351-sourcing-hold.md); C12/03 08:55の掲載矛盾/条件算術のみを受け、Workが再確認。旧ランプ候補と歴史値を保持。
+
+| ID | Previous state | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-038 | 新B SKU27351調達探索、C限定確認 | **調達追跡HOLD行のみ／DC部品採用BLOCKED** | 同一販売者ページ0.3/0.5mA・1A1/A1A矛盾。管理メーカー資料/ロット/DC電流・始動維持・寿命・着地見積なし、PDF直接403。固定効率仮定の0.492W差は実負荷削減/実BAT電流/接合熱保証でない。AC値と別社品の転用不可 |
+
+C限定レビューを全システム/ハード承認としない。D-035/036/037等の未完、HV目標、比較候補/限定不採用、保護・予算ゲート維持。
