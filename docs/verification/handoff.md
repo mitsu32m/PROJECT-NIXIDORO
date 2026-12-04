@@ -1,8 +1,16 @@
 # Handoff — PROJECT-NIXIDORO
 
-Current snapshot: **2026-12-03 22:04 JST**. Examined live HEAD: **90cd4934bc9c4148952713cfeef94845f26beac3**. 朝Work023保存df3cc437fa95818f073c04d14b7e6ffc1c12a102から2commit、新B/C BQ25185EVMのみ。毎回live HEADを正本確認。
+Current snapshot: **2026-12-04 10:03 JST**. Examined live HEAD: **efb3b08a2be0f4b839e754bd1c5626cbd74fc3ec**. 前回Work024保存6214c9a49f7132f27a37e8a0722340e5b4607f2cから1commit、新B費用/6091のみ。毎回live HEADを正本確認。
 
 ## Current Work decision package
+
+[WORK-INT-025](2026-12-04-1003-JST-WORK-INT-025-evaluation-cost-and-6091-boundaries.md): 最新Cは12/03 21:03、新B12/04 05:00と追加CAD解釈はC待ち。**NOT ORDER-READY / no formal Claim / no hardware adoption or purchase/test approval.**
+- D-039: TI EVMキャッシュ税込25,205.4円を独立確認、初回40k枠63.0135%/残14,794.6円(送料/設備/製品BOM前)。現行着地見積/在庫保証でない。Work024のCE/VIO/J8/18k解釈C待ち維持。
+- D-040: 6091は評価用調査HOLD・製品代替採用なし。公開revB1 CADをSHA固定でXML限定確認:既定ISET600Ω=公称充電500mA、VSET13kで現18kと異なる。CEは10kGND、TSは既定10kGNDで実セル温度検出済みでない。guide500mAとREADME既定1A記載差、実改版/lot不明。低価格国内値はBキャッシュ/独立確認未完。
+- A:#8/#9/#6 実温度停止/分岐熱/OVP残留。B:#7/#4 借用/購入/延期/6091/治具を実在双方向設備・着地費と評価範囲で比較。C:新B/追加CAD条件を関連バッチ、実保護/セル優先。
+- 初回40k/予備10k/総額50k UNPROVEN。評価費を含む全段階BOM不足、12/15判断提案/Jan2027末期限維持。36node/55edge、状態/依存/安全ロック維持。
+
+## Previous Work024 package (historical review snapshot)
 
 [WORK-INT-024](2026-12-03-2204-JST-WORK-INT-024-lv-evm-settings-and-ce-supply.md): C21:03を統合、BQ25185EVMは製品BOM外・LV評価専用HOLD。**NOT ORDER-READY / no formal Claim / no purchase or test approval.**
 - D-039: 公式SLUUCS1 PDF直接取得、p1の55°C超警告とp7図面を確認。750Ω/充電例13kΩはプロジェクト18k/1.2kと異なる。図示4並列バンクに公称18kなし、実設定/改版/設備/着地費未確認。

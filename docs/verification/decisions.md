@@ -1,6 +1,6 @@
 # Decision register — proposed vs verified
 
-Updated 2026-12-03 JST. This is a summary of prior project design documents, **not an engineering release approval**.
+Updated 2026-12-04 JST. This is a summary of prior project design documents, **not an engineering release approval**.
 
 | ID | Subject | Current state | Rationale / evidence | Reopen condition |
 |---|---|---|---|---|
@@ -226,3 +226,15 @@ C限定レビューを全システム/ハード承認としない。D-035/036/03
 | D-039 | 新B/C BQ25185EVM候補 | **製品BOM外・評価専用HOLD／購入・試験BLOCKED** | PDF SLUUCS1直接取得、55°C超警告確認。設定13k/750Ωは現18k/1.2kと異なる。実改版/文書差/18k設定/source-sink設備/費用未完。p7 J4→10k→VIO、SYS-J8-LDO給電とJ8工場未装着を踏まえ、J4装着だけをhigh保証とする読みはCHANGES_REQUESTED／追加Work解釈C待ち |
 
 EVMはセル/独立温度停止/5V/HV/PCB/PETGの製品適格を証明しない。全目標・保護・予算ゲート維持。
+
+
+## 2026-12-04 — WORK-INT-025 evaluation cost alternative
+
+[WORK-INT-025](2026-12-04-1003-JST-WORK-INT-025-evaluation-cost-and-6091-boundaries.md); 最新C未対象の新B/Work CAD解釈はC待ち。旧成果・不採用案を保持。
+
+| ID | Previous state | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-039 | TI EVM評価HOLD/費用不明 | **評価HOLD維持／キャッシュ価格のみ部分確認** | 税込25,205.4円は初回40kの63.0135%、残14,794.6円(送料/設備/製品BOM前)。現行着地見積/到着保証なし。借用/延期/専用治具比較を維持 |
+| D-040 | 新B 6091低価格代替、C未レビュー | **評価用調査HOLD／製品代替採用なし・C待ち** | メーカー公開revB1 CAD SHA固定/XML限定確認、既定充電500mA枝とVSET13kは現18k入力500mAと非同等。CE10kGND/TS既定10kGND、実温度保護と同一視不可。guide/README既定充電表記差・実改版・国内着地費/設備未完 |
+
+安価な基板や外部入力制限を内部DPM500mA/製品熱/USB適合の証明としない。全目標・独立保護・予算ゲート維持。
