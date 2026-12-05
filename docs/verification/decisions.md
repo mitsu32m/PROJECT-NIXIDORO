@@ -1,6 +1,6 @@
 # Decision register — proposed vs verified
 
-Updated 2026-12-04 JST. This is a summary of prior project design documents, **not an engineering release approval**.
+Updated 2026-12-05 JST. This is a summary of prior project design documents, **not an engineering release approval**.
 
 | ID | Subject | Current state | Rationale / evidence | Reopen condition |
 |---|---|---|---|---|
@@ -238,3 +238,14 @@ EVMはセル/独立温度停止/5V/HV/PCB/PETGの製品適格を証明しない�
 | D-040 | 新B 6091低価格代替、C未レビュー | **評価用調査HOLD／製品代替採用なし・C待ち** | メーカー公開revB1 CAD SHA固定/XML限定確認、既定充電500mA枝とVSET13kは現18k入力500mAと非同等。CE10kGND/TS既定10kGND、実温度保護と同一視不可。guide/README既定充電表記差・実改版・国内着地費/設備未完 |
 
 安価な基板や外部入力制限を内部DPM500mA/製品熱/USB適合の証明としない。全目標・独立保護・予算ゲート維持。
+
+
+## 2026-12-05 — WORK-INT-027 equipment envelope
+
+[WORK-INT-027](2026-12-05-1004-JST-WORK-INT-027-instrument-envelope-and-rental-scope.md); 新B/今回部分確認はC待ち、正式機器選定・契約・試験承認なし。
+
+| ID | Previous state | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-041 | 新B設備能力/レンタル案 | **設備調査HOLD／型番能力・掲載費用の部分確認、C待ち** | 2400±1.05Aは連続sink精度/温度/損失/duty条件付き。仮定全負荷1.624Aは機器限界超、製品上限を変更しない。ORIX短期1–5日35%/税10%仮定34,419円、TI EVM旧価格とのシナリオ59,624.4円は50k超。現行契約費/個体/firmware/独立SYS負荷/低電圧動特性未確認 |
+
+月額/特定費用シナリオの予算不成立と全レンタル棄却を分ける。250mA充電吸込も無条件適格としない。全目標/保護/予算ゲート維持。

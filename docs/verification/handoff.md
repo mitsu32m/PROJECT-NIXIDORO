@@ -1,8 +1,16 @@
 # Handoff — PROJECT-NIXIDORO
 
-Current snapshot: **2026-12-04 10:03 JST**. Examined live HEAD: **efb3b08a2be0f4b839e754bd1c5626cbd74fc3ec**. 前回Work024保存6214c9a49f7132f27a37e8a0722340e5b4607f2cから1commit、新B費用/6091のみ。毎回live HEADを正本確認。
+Current snapshot: **2026-12-05 10:04 JST**. Examined live HEAD: **8ecc331a51966bd30bafa4cf642bb5430b4e19aa**. 前回Work026保存0816b6d2b10560d24cbc034606a0786cb2e551a1から1commit、新B設備能力のみ。毎回live HEADを正本確認。
 
 ## Current Work decision package
+
+[WORK-INT-027](2026-12-05-1004-JST-WORK-INT-027-instrument-envelope-and-rental-scope.md): 最新Cは12/03 21:03、新B12/05 05:00と今回補足はC待ち。**NOT ORDER-READY / no formal Claim / no equipment adoption, contract or test approval.**
+- D-041: 2400公式SPEC-2400Lの±1.05A/22Wを部分確認、連続吸込は温度/損失/duty/精度脚注あり。仮定SYS3V/3.28W/eta.75/他負荷.5Wでは1.624Aで機器限界超。9.70mAモデル値を製品上限にしない。
+- ORIX表示月額89,400円税別/ソフトなしと短期1–5日35%を確認。税10%仮定短期34,419円=初回40kの86.05%、TI EVM旧キャッシュ込み59,624.4円は総額50k超。契約見積/在庫/到着日でない。全レンタル棄却ではない。
+- Keysight公式PDF/firmware/低電圧動特性/実個体未検証。Aは実保護/分岐熱/停止残留、Bは実在設備/独立SYS負荷/利用費と段階別製品BOM、Cは連続吸込脚注/短期料金/Keysight管理版を関連バッチで審査。
+- 初回40k/予備10k/総額50k UNPROVEN。12/15判断提案/Jan2027末期限維持。既存C待ち/安全ロックと36node/55edge状態依存維持。
+
+## Previous Work025 package (historical review snapshot)
 
 [WORK-INT-025](2026-12-04-1003-JST-WORK-INT-025-evaluation-cost-and-6091-boundaries.md): 最新Cは12/03 21:03、新B12/04 05:00と追加CAD解釈はC待ち。**NOT ORDER-READY / no formal Claim / no hardware adoption or purchase/test approval.**
 - D-039: TI EVMキャッシュ税込25,205.4円を独立確認、初回40k枠63.0135%/残14,794.6円(送料/設備/製品BOM前)。現行着地見積/在庫保証でない。Work024のCE/VIO/J8/18k解釈C待ち維持。
