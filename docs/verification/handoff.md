@@ -1,8 +1,17 @@
 # Handoff — PROJECT-NIXIDORO
 
-Current snapshot: **2026-12-05 10:04 JST**. Examined live HEAD: **8ecc331a51966bd30bafa4cf642bb5430b4e19aa**. 前回Work026保存0816b6d2b10560d24cbc034606a0786cb2e551a1から1commit、新B設備能力のみ。毎回live HEADを正本確認。
+Current snapshot: **2026-12-06 10:03 JST**. Examined live HEAD: **beba547c628bec758acb27b4ba6324630eba09c9**. 前回Work028保存417af5a6d4fc8310e5f3dafbc9469c9f9660e844から4commit、新B2/C2のみ。毎回live HEADを正本確認。
 
 ## Current Work decision package
+
+[WORK-INT-029](2026-12-06-1003-JST-WORK-INT-029-sys-load-accuracy-and-reference-planes.md): C12/06 03:00/09:01 PLZ164W限定レビューを統合。**NOT ORDER-READY / no formal Claim / borrowing-only LV HOLD / no test approval.**
+- D-042: モード/動作・設定範囲/FS脚注/設定確度項/独立測定面/動特性限界を記録する文書要件採用。機器適格/共通SOP改版なし。PLZ164WはLV SYS吸込の借用調査のみ、205V HVバスとBAT双方向源への転用不採用。
+- 公式表と算術を独立確認。仮定4.873333W/3VでCC M確度項±.0362549A(H FS33A)、CP M確度項±2.33924W(H FS165W)=約48%。実測誤差/総不確かさではない。1mW分解能と正確さは別。
+- 静的段階CC/独立測定CP/別校正負荷を比較し、DUT SYSと負荷端子/配線損を分ける。CC/CPは起動再現保証でない。別BAT source/sink/接地/校正/実在/費用が未完。
+- A:#9/#8/#6 実温度保護/容量停止残留/判断マージンと許容不確かさ。Bは機器catalog反復を避け実在設備と製品BOM/実磁性一組優先。CはBAT/THERM/D-029/半導体と既存未完優先。D-039/040/041全レビュー完了とはしない。
+- 初回40k/予備10k/総額50k UNPROVEN。12/15判断提案/Jan2027末期限維持。36node/55edge、全状態/依存/安全ロック維持。
+
+## Previous Work027 package (historical review snapshot)
 
 [WORK-INT-027](2026-12-05-1004-JST-WORK-INT-027-instrument-envelope-and-rental-scope.md): 最新Cは12/03 21:03、新B12/05 05:00と今回補足はC待ち。**NOT ORDER-READY / no formal Claim / no equipment adoption, contract or test approval.**
 - D-041: 2400公式SPEC-2400Lの±1.05A/22Wを部分確認、連続吸込は温度/損失/duty/精度脚注あり。仮定SYS3V/3.28W/eta.75/他負荷.5Wでは1.624Aで機器限界超。9.70mAモデル値を製品上限にしない。

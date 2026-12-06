@@ -1,6 +1,6 @@
 # Decision register — proposed vs verified
 
-Updated 2026-12-05 JST. This is a summary of prior project design documents, **not an engineering release approval**.
+Updated 2026-12-06 JST. This is a summary of prior project design documents, **not an engineering release approval**.
 
 | ID | Subject | Current state | Rationale / evidence | Reopen condition |
 |---|---|---|---|---|
@@ -249,3 +249,14 @@ EVMはセル/独立温度停止/5V/HV/PCB/PETGの製品適格を証明しない�
 | D-041 | 新B設備能力/レンタル案 | **設備調査HOLD／型番能力・掲載費用の部分確認、C待ち** | 2400±1.05Aは連続sink精度/温度/損失/duty条件付き。仮定全負荷1.624Aは機器限界超、製品上限を変更しない。ORIX短期1–5日35%/税10%仮定34,419円、TI EVM旧価格とのシナリオ59,624.4円は50k超。現行契約費/個体/firmware/独立SYS負荷/低電圧動特性未確認 |
 
 月額/特定費用シナリオの予算不成立と全レンタル棄却を分ける。250mA充電吸込も無条件適格としない。全目標/保護/予算ゲート維持。
+
+
+## 2026-12-06 — WORK-INT-029 SYS load uncertainty
+
+[WORK-INT-029](2026-12-06-1003-JST-WORK-INT-029-sys-load-accuracy-and-reference-planes.md); C03:00/09:01のPLZ164W表/条件算術を受け、メーカー表をWorkも独立確認。
+
+| ID | Previous state | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-042 | 新PLZ164W SYS負荷/確度レビュー | **測定根拠の文書要件採用／機器は借用調査HOLD** | モード/動作・設定範囲/FS/確度項/測定面/動特性限界を記録。4.873333W例のCP項±2.33924W(H FS165W)、CC項±.0362549A(H FS33A)。実測誤差や総不確かさではない。独立DUT端子測定と判断マージンから許容値を定義。150V定格のため205Vバス使用不採用、BAT双方向源とは別 |
+
+静的段階CC/独立測定CPは比較候補、起動/過渡等価・機器適格・試験承認なし。D-039/040/041等の以前の原資料レビューを一括完了せず、全目標/保護/予算ゲート維持。
