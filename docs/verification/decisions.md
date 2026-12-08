@@ -1,6 +1,6 @@
 # Decision register — proposed vs verified
 
-Updated 2026-12-06 JST. This is a summary of prior project design documents, **not an engineering release approval**.
+Updated 2026-12-08 JST. This is a summary of prior project design documents, **not an engineering release approval**.
 
 | ID | Subject | Current state | Rationale / evidence | Reopen condition |
 |---|---|---|---|---|
@@ -260,3 +260,14 @@ EVMはセル/独立温度停止/5V/HV/PCB/PETGの製品適格を証明しない�
 | D-042 | 新PLZ164W SYS負荷/確度レビュー | **測定根拠の文書要件採用／機器は借用調査HOLD** | モード/動作・設定範囲/FS/確度項/測定面/動特性限界を記録。4.873333W例のCP項±2.33924W(H FS165W)、CC項±.0362549A(H FS33A)。実測誤差や総不確かさではない。独立DUT端子測定と判断マージンから許容値を定義。150V定格のため205Vバス使用不採用、BAT双方向源とは別 |
 
 静的段階CC/独立測定CPは比較候補、起動/過渡等価・機器適格・試験承認なし。D-039/040/041等の以前の原資料レビューを一括完了せず、全目標/保護/予算ゲート維持。
+
+
+## 2026-12-08 — WORK-INT-034 LT8304-1 scope
+
+[WORK-INT-034](2026-12-08-2201-JST-WORK-INT-034-lt8304-low-sys-and-light-load.md); C21:02とWorkのADI Rev.B/DN1047独立確認。旧成果・限定不採用を保持。
+
+| ID | Previous state | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-043 | 新B LT8304-1参照/低SYSモデル、C限定レビュー | **比較調査HOLD／条件付き低SYS全目標の優先度低下、全面棄却なし** | 完全リセットIpk2A設計基準では3V/理想でも≤3W<3.28W。2Aは24V/25°C表の最大制限最小値で絶対上限/3V hot保証でない。-1の950ns/最小負荷2%はtyp、0.32mA例をプリロード仕様にしない。実SYS/同時・消灯負荷/実磁性・波形/独立保護/熱/着地費待ち。モデル範囲・試験条件の明記のみ採用 |
+
+B17:00は950ns差を既に明記。Cの変更要求は今後の軽負荷実回路確認として保持。DN1047は別電圧の参照範囲で205V適格一組でない。5V前段は別途電力/熱/起動確認が必要。D-029/D-033、全安全ロックと予算UNPROVENを維持。

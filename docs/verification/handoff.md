@@ -1,8 +1,21 @@
 # Handoff — PROJECT-NIXIDORO
 
-Current snapshot: **2026-12-06 10:03 JST**. Examined live HEAD: **beba547c628bec758acb27b4ba6324630eba09c9**. 前回Work028保存417af5a6d4fc8310e5f3dafbc9469c9f9660e844から4commit、新B2/C2のみ。毎回live HEADを正本確認。
+Current snapshot: **2026-12-08 22:01 JST**. Examined live HEAD: **bc7182d2727a2f539e380e2fb3b98b1d8ddc214e**. 前回Work033から3commit、新B2/C1のみ。毎回live HEADを正本確認。
 
 ## Current Work decision package
+
+[WORK-INT-034](2026-12-08-2201-JST-WORK-INT-034-lt8304-low-sys-and-light-load.md): C21:02のLT8304-1限定レビューを統合、WorkもRev.B/DN1047と算術を独立確認。**NOT ORDER-READY / no formal Claim / hardware HOLD.**
+- D-043: 完全リセット/Ipk2A基準では3V理想でも≤3W<3.28W。条件付き優先度低下のみ、絶対2A上限/全方式棄却/3V hot保証とはしない。5V前段案も損失/起動/熱未証明。
+- -1の950ns/最小負荷2%はtyp。標準160ns/<0.5%を流用せず、0.32mA例をプリロード値にしない。B17:00は時間差を既に明記、次は実消灯/同時負荷と実最小SYS。
+- DN1047/SUMIDA例は205V適格一組でも現行調達保証でもない。既存MAX668結合/LM5155/LT8302等比較、D-029/D-033/独立温度・OVPを維持。
+- A #9/#8/#6は実保護/容量停止残留/最低SYS熱、B #2/#4/#7は実負荷台帳/適格一組/着地BOM、CはBAT/THERM/D-029と既存未完優先。全backlog完了とはしない。
+- 初回40k/予備10k/総額50k UNPROVEN。12/15判断提案/2027年1月末期限維持。具体LV先行パッケージ未成立、承認要求なし。36node/55edge状態/依存/全ロック維持。
+
+## Previous Work029 package (historical snapshot)
+
+Current snapshot: **2026-12-06 10:03 JST**. Examined live HEAD: **beba547c628bec758acb27b4ba6324630eba09c9**. 前回Work028保存417af5a6d4fc8310e5f3dafbc9469c9f9660e844から4commit、新B2/C2のみ。毎回live HEADを正本確認。
+
+### Work029 decision package
 
 [WORK-INT-029](2026-12-06-1003-JST-WORK-INT-029-sys-load-accuracy-and-reference-planes.md): C12/06 03:00/09:01 PLZ164W限定レビューを統合。**NOT ORDER-READY / no formal Claim / borrowing-only LV HOLD / no test approval.**
 - D-042: モード/動作・設定範囲/FS脚注/設定確度項/独立測定面/動特性限界を記録する文書要件採用。機器適格/共通SOP改版なし。PLZ164WはLV SYS吸込の借用調査のみ、205V HVバスとBAT双方向源への転用不採用。
