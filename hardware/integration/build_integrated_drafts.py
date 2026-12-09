@@ -78,13 +78,23 @@ def build_hv(path):
         d.place('PASSIVE',ref,val,x,y,{'1':n1,'2':n2})
     d.place('CONN2','J2','HV output RESERVED no generator',215,55,{'1':'HV_OUT_TODO','2':'HV_RETURN_TODO'})
     for i,note in enumerate([
-        'NO HV POWER STAGE: T1 ratio Lp saturation isolation and temperature unverified.',
+        'Candidate flyback windings below. Continuous power, switch and clamp TBD.',
         'HV_FB_TODO/CS_TODO/MOS_GATE_TODO are UNCONNECTED stage interfaces, not a working converter.',
         'HV_RUN_TODO is pulled low; HV_EN_REQ not yet connected. OVP and discharge absent.',
-        'J2 is an interface reservation only. No 200V supply can be produced by this schematic.',
+        'J2 shows candidate output polarity. Switch, output capacitor and protection are TBD.',
         'TTRN-060S-013-T JLC listing has no electrical transformer specification; no substitution assumed.',
         'Do not manufacture, energize, or populate until independent OVP/bleeder and stage are reviewed.'
     ]): d.note(note,25,145+i*5)
+    d.note('T1 / D1 candidate connection - Sumida S-0227-6257 sheet 2/3, section 3-1',25,185)
+    d.define('T087', [('3','PRI dot','L','passive'),('5','PRI end','L','passive'),
+                      ('6','SEC dot','R','passive'),('10','SEC end','R','passive')],38.1,15.24)
+    d.place('T087','T1','13324-T087 candidate',70,210,
+            {'3':'+5V_HV','5':'HV_SW_TBD','6':'HV_RETURN_TODO','10':'HV_RECT_A'},
+            datasheet='https://media.digikey.com/pdf/Data%20Sheets/Sumida%20PDFs/13324-T087_Spec.pdf')
+    d.define('RECTIFIER_ROLE',[('A','Anode','L','passive'),('K','Cathode','R','passive')],30.48,12.7)
+    d.place('RECTIFIER_ROLE','D1','Rectifier MPN TBD',155,210,{'A':'HV_RECT_A','K':'HV_OUT_TODO'})
+    d.note('ON: V(3)>V(5), V(6)>V(10), D1 blocks. OFF: pin 10 supplies D1.A.',25,235)
+    d.note('Pin 5 is the future drain. Return bond, FB, CS, independent cutoff and discharge TBD.',25,240)
     d.write(path)
 
 def build_ctrl(path):
