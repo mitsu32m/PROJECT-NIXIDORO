@@ -1,5 +1,5 @@
 # PROJECT-NIXIDORO research tree; source of truth for node state.
-# Updated: 2026-12-08 JST. This is a curated baseline, not a complete validated engineering record.
+# Updated: 2026-12-14 JST. This is a curated baseline, not a complete validated engineering record.
 schema_version: 1
 project: PROJECT-NIXIDORO
 branch: codex/reva-integrated-prototype-review
@@ -80,8 +80,8 @@ nodes:
     status: in_progress
     depends_on: [HV-DR]
     issue_id: HV-004
-    exit_criteria: "Resolve RS655-9413 raw-PDF reproducibility and controlled revision/DC/lot applicability; Applicable manufacturer revision and exact lot/suffix lifecycle, DC operating current and life; Manufacturer ratings and current-limiting values plus a supervised measurement plan"
-    evidence: [docs/verification/open-issues.md, docs/verification/2026-11-18-2103-JST-C-REVIEW-004-hv004-lamp-sys001-direct-mode.md, docs/verification/2026-11-23-2201-JST-WORK-INT-004-power-discharge-topology-integration.md, docs/verification/2026-11-25-2159-JST-WORK-INT-008-neon-revision-and-lifecycle-gate.md, docs/verification/2026-11-27-2202-JST-WORK-INT-012-cutoff-review-and-rs-source-conflict.md, docs/verification/2026-11-28-1004-JST-WORK-INT-013-rs-reproducibility-and-lt3751-boundary.md, docs/verification/2026-12-03-1003-JST-WORK-INT-023-neon-27351-sourcing-hold.md]
+    exit_criteria: "D-044 user-selected IN-12B, INS-1 and purchased sockets; establish applicable DC ratings, actual lot and polarity, fit/pinout, worst simultaneous current and life, current-limiting values and supervised measurement plan; old RS/VCC sources retained as comparison history"
+    evidence: [docs/components.md, docs/procurement/purchases.csv, docs/verification/decisions.md, docs/verification/open-issues.md, docs/verification/2026-11-18-2103-JST-C-REVIEW-004-hv004-lamp-sys001-direct-mode.md, docs/verification/2026-11-23-2201-JST-WORK-INT-004-power-discharge-topology-integration.md, docs/verification/2026-11-25-2159-JST-WORK-INT-008-neon-revision-and-lifecycle-gate.md, docs/verification/2026-11-27-2202-JST-WORK-INT-012-cutoff-review-and-rs-source-conflict.md, docs/verification/2026-11-28-1004-JST-WORK-INT-013-rs-reproducibility-and-lt3751-boundary.md, docs/verification/2026-12-03-1003-JST-WORK-INT-023-neon-27351-sourcing-hold.md]
   - id: PWR-001
     title: 5V regulator power and thermal feasibility
     status: in_progress
