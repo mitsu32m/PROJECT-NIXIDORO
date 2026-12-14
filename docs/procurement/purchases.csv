@@ -1,0 +1,1 @@
+purchase_id,order_id,purchase_date,supplier,item_name,manufacturer,mpn,quantity,unit_price,item_subtotal,shipping,tax_fees,discount,currency,actual_paid_jpy,estimated_jpy,board,category,purpose,order_status,payment_status,expected_arrival,arrival_date,received_quantity,adoption_status,verification_status,evidence_filenames,notes
