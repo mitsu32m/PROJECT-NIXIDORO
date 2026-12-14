@@ -39,6 +39,12 @@ assert net_of('PWR','J1',3)==net_of('HV','J1',3)=='HV_EN_REQ'
 assert net_of('PWR','J1',4)==net_of('HV','J1',4)=='HV_FAULT_N'
 assert net_of('PWR','J1',1)=='+5V_PWR'
 assert net_of('HV','J1',1)=='+5V_HV'
+# Sumida S-0227-6257, section 3-1: pins 3 and 6 have the same polarity.
+assert net_of('HV','T1',3) == net_of('HV','J1',1)
+assert net_of('HV','T1',5) == 'HV_SW_TBD'
+assert net_of('HV','T1',6) == net_of('HV','J2',2) == 'HV_RETURN_TODO'
+assert net_of('HV','T1',10) == net_of('HV','D1','A') == 'HV_RECT_A'
+assert net_of('HV','D1','K') == net_of('HV','J2',1) == 'HV_OUT_TODO'
 for ch in range(1,33):
     pin=34+ch if ch<=10 else ch-10
     expect=(f'TUBE_A_K{ch-1}' if ch<=10 else

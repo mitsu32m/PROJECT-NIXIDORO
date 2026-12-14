@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "C:\\Users\\nakan\\OneDrive\\ドキュメント\\NIXIDORO\\PROJECT-NIXIDORO-repo\\hardware\\hv\\RevA-draft\\HV_RevA.kicad_sch")
-		(date "2026-11-15T19:23:55")
+		(source "hardware/hv/RevA-draft/HV_RevA.kicad_sch")
+		(date "2026-12-09T14:01:26")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -85,7 +85,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "cdffffee-80e8-414c-a5f0-10fed04dbdf3")
+			(tstamps "3884baf3-8796-45b7-a730-3ae40d085404")
 			(units
 				(unit
 					(name "A")
@@ -131,7 +131,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "59a520f2-f3ec-4b79-a9f9-a5456fb3bd0c")
+			(tstamps "bd457beb-d549-4ff3-8032-63ad8975e2a6")
 			(units
 				(unit
 					(name "A")
@@ -177,7 +177,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "bc65b00c-3222-4727-b9c2-8d682caca965")
+			(tstamps "4d8298c7-7450-492e-818a-0f1772544e09")
 			(units
 				(unit
 					(name "A")
@@ -187,6 +187,52 @@
 						)
 						(pin
 							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "Rectifier MPN TBD")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Project")
+				(part "RECTIFIER_ROLE")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HV_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "915f989d-78f4-49da-9780-7a8cd7bd28cc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "K")
 						)
 					)
 				)
@@ -223,7 +269,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4641c744-a089-4dd7-859f-0e9d9270bbdf")
+			(tstamps "505329b0-73e4-4912-8540-2d065ff0fbc3")
 			(units
 				(unit
 					(name "A")
@@ -275,7 +321,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5cb37e85-2804-4583-96d9-8b5bb56afcde")
+			(tstamps "019bddd6-8376-4b87-a8c6-735e40ae2efb")
 			(units
 				(unit
 					(name "A")
@@ -321,7 +367,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f1a10c36-e3f7-4cad-ae7c-bbb209c7081b")
+			(tstamps "71d904c0-2fd0-4225-b2fb-58f1350f0934")
 			(units
 				(unit
 					(name "A")
@@ -367,7 +413,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3f2febd4-67a6-401b-991d-85d0c14a2bb2")
+			(tstamps "6b1bd78c-3d90-4290-8286-f3487b4d7b58")
 			(units
 				(unit
 					(name "A")
@@ -377,6 +423,58 @@
 						)
 						(pin
 							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "T1")
+			(value "13324-T087 candidate")
+			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Sumida%20PDFs/13324-T087_Spec.pdf")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://media.digikey.com/pdf/Data%20Sheets/Sumida%20PDFs/13324-T087_Spec.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Project")
+				(part "T087")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "HV_RevA.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "683ee8a7-601e-4a28-a248-815fccfcb60e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "10")
 						)
 					)
 				)
@@ -413,7 +511,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e4893d95-45bb-436c-8cf7-ea886833c9b8")
+			(tstamps "5458cef1-2a0c-41af-8cfe-b1d9c02dd60f")
 			(units
 				(unit
 					(name "A")
@@ -632,6 +730,37 @@
 		)
 		(libpart
 			(lib "Project")
+			(part "RECTIFIER_ROLE")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "RECTIFIER_ROLE")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "A")
+					(name "Anode")
+					(type "passive")
+				)
+				(pin
+					(num "K")
+					(name "Cathode")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Project")
 			(part "SUPPLY_MARK")
 			(fields
 				(field
@@ -653,6 +782,47 @@
 					(num "1")
 					(name "external_supply")
 					(type "power_out")
+				)
+			)
+		)
+		(libpart
+			(lib "Project")
+			(part "T087")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "T087")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "3")
+					(name "PRI_dot")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "PRI_end")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "SEC_dot")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "SEC_end")
+					(type "passive")
 				)
 			)
 		)
@@ -678,6 +848,12 @@
 				(ref "J1")
 				(pin "1")
 				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "T1")
+				(pin "3")
+				(pinfunction "PRI_dot_3")
 				(pintype "passive")
 			)
 			(node
@@ -789,6 +965,12 @@
 			(name "/HV_OUT_TODO")
 			(class "Default")
 			(node
+				(ref "D1")
+				(pin "K")
+				(pinfunction "Cathode_K")
+				(pintype "passive")
+			)
+			(node
 				(ref "J2")
 				(pin "1")
 				(pinfunction "1_1")
@@ -797,6 +979,23 @@
 		)
 		(net
 			(code "8")
+			(name "/HV_RECT_A")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "A")
+				(pinfunction "Anode_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "T1")
+				(pin "10")
+				(pinfunction "SEC_end_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
 			(name "/HV_RETURN_TODO")
 			(class "Default")
 			(node
@@ -805,9 +1004,15 @@
 				(pinfunction "2_2")
 				(pintype "passive")
 			)
+			(node
+				(ref "T1")
+				(pin "6")
+				(pinfunction "SEC_dot_6")
+				(pintype "passive")
+			)
 		)
 		(net
-			(code "9")
+			(code "10")
 			(name "/HV_RUN_TODO")
 			(class "Default")
 			(node
@@ -824,7 +1029,18 @@
 			)
 		)
 		(net
-			(code "10")
+			(code "11")
+			(name "/HV_SW_TBD")
+			(class "Default")
+			(node
+				(ref "T1")
+				(pin "5")
+				(pinfunction "PRI_end_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
 			(name "/MAX_FREQ")
 			(class "Default")
 			(node
@@ -841,7 +1057,7 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "13")
 			(name "/MAX_LDO")
 			(class "Default")
 			(node
@@ -858,7 +1074,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "14")
 			(name "/MAX_REF")
 			(class "Default")
 			(node
@@ -875,7 +1091,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "15")
 			(name "/MOS_GATE_TODO")
 			(class "Default")
 			(node
