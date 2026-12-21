@@ -43,7 +43,13 @@ class Draft:
         for num,pname,side,typ,px,py,a in pins:
             atx,aty=round(x+px,4),round(y-py,4)
             if num in nets:
-                self.items.append(f'(label {q(nets[num])} (at {atx} {aty} 0) (effects (font (size 0.8 0.8)) (justify left bottom)) (uuid {q(uid())}))')
+                orient = 0
+                if self.name == 'HV_RevA':
+                    end = round(atx + (-3.81 if side == 'L' else 3.81), 4)
+                    self.items.append(f'(wire (pts (xy {atx} {aty}) (xy {end} {aty})) (stroke (width 0) (type default)) (uuid {q(uid())}))')
+                    atx = end
+                    orient = 180 if side == 'L' else 0
+                self.items.append(f'(label {q(nets[num])} (at {atx} {aty} {orient}) (effects (font (size 0.8 0.8)) (justify left bottom)) (uuid {q(uid())}))')
             else:
                 self.items.append(f'(no_connect (at {atx} {aty}) (uuid {q(uid())}))')
 
@@ -62,7 +68,7 @@ class Draft:
 P=[('1','1','L','passive'),('2','2','R','passive')]
 
 def build_hv(path):
-    d=Draft('HV_RevA','PROJECT-NIXIDORO HV control interface - transformer unverified')
+    d=Draft('HV_RevA','PROJECT-NIXIDORO HV flyback and protection candidates')
     d.define('MAX668',[(str(i),name,'L' if i<=5 else 'R',typ) for i,name,typ in [
         (1,'LDO','power_out'),(2,'FREQ','input'),(3,'GND','power_in'),(4,'REF','power_out'),(5,'FB','input'),
         (6,'CS+','input'),(7,'PGND','power_in'),(8,'EXT','output'),(9,'VCC','power_in'),(10,'SYNC/SHDN','input')]],30.48,25.4)
@@ -73,18 +79,43 @@ def build_hv(path):
     d.define('CONN4',[(str(i),str(i),'L','passive') for i in range(1,5)],17.78,17.78)
     d.define('CONN2',[(str(i),str(i),'L','passive') for i in range(1,3)],17.78,12.7)
     d.place('CONN4','J1','PWR-HV LV interface tentative',45,55,{'1':'+5V_HV','2':'GND','3':'HV_EN_REQ','4':'HV_FAULT_N'})
-    d.place('MAX668','U1','MAX668EUB+T',125,60,{'1':'MAX_LDO','2':'MAX_FREQ','3':'GND','4':'MAX_REF','5':'HV_FB_TODO','6':'HV_CS_TODO','7':'GND','8':'MOS_GATE_TODO','9':'+5V_HV','10':'HV_RUN_TODO'},'Package_SO:MSOP-10_3x3mm_P0.5mm','https://www.analog.com/media/en/technical-documentation/data-sheets/MAX668-MAX669.pdf')
+    d.place('MAX668','U1','MAX668EUB+T',125,60,{'1':'MAX_LDO','2':'MAX_FREQ','3':'GND','4':'MAX_REF','5':'FB','6':'CS','7':'GND','8':'MOS_GATE_TODO','9':'+5V_HV','10':'HV_RUN_TODO'},'Package_SO:MSOP-10_3x3mm_P0.5mm','https://www.analog.com/media/en/technical-documentation/data-sheets/MAX668-MAX669.pdf')
     for ref,val,x,y,n1,n2 in [('C1','1uF LDO bypass',55,105,'MAX_LDO','GND'),('C2','0.22uF REF bypass',85,105,'MAX_REF','GND'),('C3','0.1uF VCC bypass',115,105,'+5V_HV','GND'),('R1','200k 250kHz candidate',145,105,'MAX_FREQ','GND'),('R2','100k default OFF',175,105,'HV_RUN_TODO','GND')]:
         d.place('PASSIVE',ref,val,x,y,{'1':n1,'2':n2})
-    d.place('CONN2','J2','HV output RESERVED no generator',215,55,{'1':'HV_OUT_TODO','2':'HV_RETURN_TODO'})
-    for i,note in enumerate([
-        'NO HV POWER STAGE: T1 ratio Lp saturation isolation and temperature unverified.',
-        'HV_FB_TODO/CS_TODO/MOS_GATE_TODO are UNCONNECTED stage interfaces, not a working converter.',
-        'HV_RUN_TODO is pulled low; HV_EN_REQ not yet connected. OVP and discharge absent.',
-        'J2 is an interface reservation only. No 200V supply can be produced by this schematic.',
-        'TTRN-060S-013-T JLC listing has no electrical transformer specification; no substitution assumed.',
-        'Do not manufacture, energize, or populate until independent OVP/bleeder and stage are reviewed.'
-    ]): d.note(note,25,145+i*5)
+    d.place('CONN2','J2','HV output candidate',215,55,{'1':'HV_OUT_TODO','2':'GND'})
+    d.note('CCM design candidate / 11 mA display, 16 mA margin. RUN held low pending interlock.',25,155)
+    d.note('T1 / D1 candidate connection - Sumida S-0227-6257 sheet 2/3, section 3-1',25,185)
+    d.define('T087', [('3','PRI dot','L','passive'),('5','PRI end','L','passive'),
+                      ('6','SEC dot','R','passive'),('10','SEC end','R','passive')],38.1,15.24)
+    d.place('T087','T1','13324-T087 candidate',70,210,
+            {'3':'+5V_HV','5':'HV_SW','6':'GND','10':'HV_RECT_A'},
+            datasheet='https://media.digikey.com/pdf/Data%20Sheets/Sumida%20PDFs/13324-T087_Spec.pdf')
+    d.define('RECTIFIER_ROLE',[('A','Anode','L','passive'),('K','Cathode','R','passive')],30.48,12.7)
+    d.place('RECTIFIER_ROLE','D1','STTH1R06U 600V',155,210,{'A':'HV_RECT_A','K':'HV_OUT_TODO'})
+    d.note('ON: V(3)>V(5), V(6)>V(10), D1 blocks. OFF: pin 10 supplies D1.A.',25,235)
+    d.define('PMV60ENEA',[('1','G','L','input'),('2','S','R','passive'),('3','D','R','passive')],25.4,12.7)
+    d.place('PMV60ENEA','Q1','PMV60ENEA 40V candidate',245,210,
+            {'1':'GATE','2':'CS','3':'HV_SW'}, datasheet='https://assets.nexperia.com/documents/data-sheet/PMV60ENEA.pdf')
+    d.define('TLV6700_DDC', [('1','OUTA','R','open_collector'),('2','GND','L','power_in'),
+                             ('3','INA+','L','input'),('4','INB-','L','input'),
+                             ('5','VDD','L','power_in'),('6','OUTB','R','open_collector')],30.48,17.78)
+    d.place('TLV6700_DDC','U2','TLV6700DDC candidate',340,210,
+            {'2':'GND','3':'GND','4':'OVP_SENSE','5':'+5V_HV','6':'HV_RUN_TODO'})
+    # Two separate dividers. The open drain sinks SHDN independently of firmware.
+    parts = [
+        ('R3','43m 1% 0.5W','CS','GND'), ('R4','10R gate','MOS_GATE_TODO','GATE'),
+        ('R5','100k gate-source','GATE','CS'), ('C4','ECWFE2W105J 1u 450V','HV_OUT_TODO','GND'),
+        ('R6','499k 0.1%','HV_OUT_TODO','FB1'), ('R7','499k 0.1%','FB1','FB2'),
+        ('R8','316k 0.1%','FB2','FB3'), ('R9','316k 0.1%','FB3','FB'),
+        ('R10','10k 0.1%','FB','GND'), ('R11','178k 0.1%','HV_OUT_TODO','OVP1'),
+        ('R12','178k 0.1%','OVP1','OVP2'), ('R13','178k 0.1%','OVP2','OVP_SENSE'),
+        ('R14','1k 0.1%','OVP_SENSE','GND'), ('C5','100n U2 bypass','+5V_HV','GND'),
+        ('R15','330k 1%','HV_OUT_TODO','BLEED_A'), ('R16','330k 1%','BLEED_A','GND'),
+        ('R17','330k 1%','HV_OUT_TODO','BLEED_B'), ('R18','330k 1%','BLEED_B','GND'),
+    ]
+    for index,(ref,value,one,two) in enumerate(parts):
+        d.place('PASSIVE',ref,value,45+80*(index%6),265+32*(index//6),{'1':one,'2':two})
+    d.note('OUTB pulls RUN low on overvoltage. Request remains isolated until latch / brownout / input cutoff review.',25,360)
     d.write(path)
 
 def build_ctrl(path):
