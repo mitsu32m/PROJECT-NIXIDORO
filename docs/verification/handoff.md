@@ -2,6 +2,12 @@
 
 Current snapshot: **2026-12-08 22:01 JST**. Examined live HEAD: **bc7182d2727a2f539e380e2fb3b98b1d8ddc214e**. 前回Work033から3commit、新B2/C1のみ。毎回live HEADを正本確認。
 
+## Latest user design decision (2026-12-14 JST)
+
+**2026-12-14 ユーザー決定 D-044: IN-12B×2（購入3）、INS-1×12（購入15）、Tubes StoreのIN-12/IN-15/IV-22対応完成ソケット×2（購入2）をRev.Aの採用部品とする。現物未受領・未検証。ソケット個別型番/フットプリント、DC定格/極性/点灯特性/寿命・各電流制限抵抗は要確認。** [D-044](decisions.md#2026-12-14--ユーザー決定-d-044-表示部品)、[購入台帳](../procurement/purchases.csv)。
+- 新規設計・図面・BOMはこの3品目を前提に進める。旧RS/VCC等と個別接点は比較履歴。購入合計9,013円、残開発予算30,987円（1万円留保）。
+- 販売店公称値で11mA（2.5mA×2＋0.5mA×12）は仮負荷。200–205V/16mAの既存検証目標・安全ゲートと実測待ちを維持。HV-004は購入品の特性・ピン/実装確認に集中する。
+
 ## Current Work decision package
 
 [WORK-INT-034](2026-12-08-2201-JST-WORK-INT-034-lt8304-low-sys-and-light-load.md): C21:02のLT8304-1限定レビューを統合、WorkもRev.B/DN1047と算術を独立確認。**NOT ORDER-READY / no formal Claim / hardware HOLD.**

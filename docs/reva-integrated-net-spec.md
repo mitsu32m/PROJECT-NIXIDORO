@@ -1,6 +1,7 @@
 # Rev.A 統合ネット仕様・設計差分（PWR / CTRL / HV）
-Updated 2026-11-19 JST (thermal compatibility hold appended; baseline nets unchanged)
+Updated 2026-12-14 JST (表示管・ソケット採用決定追記；基準ネット変更なし)
 Status: **PROPOSED / NOT A KICAD SCHEMATIC / NOT ORDER-READY**
+**2026-12-14 ユーザー決定 D-044: IN-12B×2（購入3）、INS-1×12（購入15）、Tubes StoreのIN-12/IN-15/IV-22対応完成ソケット×2（購入2）をRev.Aの採用部品とする。現物未受領・未検証。ソケット個別型番/フットプリント、DC定格/極性/点灯特性/寿命・各電流制限抵抗は要確認。** [決定記録](verification/decisions.md#2026-12-14--ユーザー決定-d-044-表示部品)。
 **2026-11-19温度適合保留：** /CE=GNDと直接10k/B3435は候補セルの充電範囲・電池単独温度保護を保証しない。下記追記とWORK-INT-003/#9を参照。KiCadの配線は変更していない。
 
 これは2026-11-14までのドラフトを**Rev.Aの単一設計候補**へ統合するチェックリスト。全型番のピン番号や性能を再実測・再承認した確定回路ではない。旧資料のTPS63031/3V3_PERIPH/XIAO/74AHCT125表記は比較履歴であり、このページの第一候補と混同しない。
@@ -19,7 +20,7 @@ flowchart TD
  SYS --> V5[TPS61023 EN制御 5V]
  V5 --> HV[MAX668 HV PCB + OVP/放電]
  V5 --> LOGIC[SN74LV4T125 + HV5524 VDD]
- LOGIC --> TUBE[12ネオン + 2 IN-12B カソード]
+ LOGIC --> TUBE[12 INS-1 + 2 IN-12B カソード]
  HV --> TUBE
 ```
 - **PWR:** USB-C + BQ25185 + 5V TPS61023。**TPS63031はRev.A基準構成ではDNP/省略候補**、保険として比較仕様を旧資料に残す（独立3V3の動作検証が不要という意味ではない）。

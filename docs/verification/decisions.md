@@ -1,6 +1,6 @@
 # Decision register — proposed vs verified
 
-Updated 2026-12-08 JST. This is a summary of prior project design documents, **not an engineering release approval**.
+Updated 2026-12-14 JST. This is a summary of prior project design documents, **not an engineering release approval**.
 
 | ID | Subject | Current state | Rationale / evidence | Reopen condition |
 |---|---|---|---|---|
@@ -271,3 +271,11 @@ EVMはセル/独立温度停止/5V/HV/PCB/PETGの製品適格を証明しない�
 | D-043 | 新B LT8304-1参照/低SYSモデル、C限定レビュー | **比較調査HOLD／条件付き低SYS全目標の優先度低下、全面棄却なし** | 完全リセットIpk2A設計基準では3V/理想でも≤3W<3.28W。2Aは24V/25°C表の最大制限最小値で絶対上限/3V hot保証でない。-1の950ns/最小負荷2%はtyp、0.32mA例をプリロード仕様にしない。実SYS/同時・消灯負荷/実磁性・波形/独立保護/熱/着地費待ち。モデル範囲・試験条件の明記のみ採用 |
 
 B17:00は950ns差を既に明記。Cの変更要求は今後の軽負荷実回路確認として保持。DN1047は別電圧の参照範囲で205V適格一組でない。5V前段は別途電力/熱/起動確認が必要。D-029/D-033、全安全ロックと予算UNPROVENを維持。
+
+## 2026-12-14 — ユーザー決定 D-044 表示部品
+
+| ID | Subject | Current disposition | Reason / conditions |
+|---|---|---|---|
+| D-044 | 表示管とソケットの型番・調達品選定 | **CONFIRMED / adopted（ユーザー指定）** | 2026-12-14 ユーザー決定 D-044: IN-12B×2（購入3）、INS-1×12（購入15）、Tubes StoreのIN-12/IN-15/IV-22対応完成ソケット×2（購入2）をRev.Aの採用部品とする。現物未受領・未検証。ソケット個別型番/フットプリント、DC定格/極性/点灯特性/寿命・各電流制限抵抗は要確認。 [購入台帳](../procurement/purchases.csv)。RS PRO、VCC A1A、その他のネオン候補及び旧個別接点案は比較履歴。 |
+
+購入実績: 9,013円（送料込み）。INS-1の販売店公称0.5mA、IN-12Bの販売店記載2.5mAから、数字各1桁とINS-1全12灯、コンマ消灯の仮負荷は2×2.5+12×0.5=11mA。これは販売店値に基づくシナリオであり、保証最大電流・実測値・採用電流制限抵抗ではない。従来200–205V/16mA検証目標と安全条件は維持する。出典: [INS-1](https://tubes-store.com/product_info.php?products_id=1323)、[IN-12B](https://tubes-store.com/product_info.php?products_id=39)。HV-004は実機/DC電流・寿命・極性・ピン確認が必要なためOPEN。現物が不適合の場合は設計変更を提案し、ユーザー判断を得る。

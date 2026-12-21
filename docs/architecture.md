@@ -19,11 +19,13 @@ flowchart TB
  V5 --> DRIVER[HV5524 VDD]
  MCU --> LEVEL
  LEVEL --> DRIVER
- HV --> LAMPS[12 neon lamps with current limit]
+ HV --> LAMPS[12 INS-1 lamps with current limit]
  HV --> DIGITS[2 IN-12B with current limit]
  DRIVER --> LAMPS
  DRIVER --> DIGITS
 ```
+
+**2026-12-14 ユーザー決定 D-044: IN-12B×2（購入3）、INS-1×12（購入15）、Tubes StoreのIN-12/IN-15/IV-22対応完成ソケット×2（購入2）をRev.Aの採用部品とする。現物未受領・未検証。ソケット個別型番/フットプリント、DC定格/極性/点灯特性/寿命・各電流制限抵抗は要確認。**
 
 ## 有力な基板分割 [PROPOSED]
 - **PWR（電源管理PCB）**: USB-C、BQ25185、電池・NTC、5V TPS61023。独立3.3V TPS63031はRev.A第一候補で省略。試作基板を完成品へ転用する第一候補。
