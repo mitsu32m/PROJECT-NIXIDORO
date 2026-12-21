@@ -41,10 +41,20 @@ assert net_of('PWR','J1',1)=='+5V_PWR'
 assert net_of('HV','J1',1)=='+5V_HV'
 # Sumida S-0227-6257, section 3-1: pins 3 and 6 have the same polarity.
 assert net_of('HV','T1',3) == net_of('HV','J1',1)
-assert net_of('HV','T1',5) == 'HV_SW_TBD'
-assert net_of('HV','T1',6) == net_of('HV','J2',2) == 'HV_RETURN_TODO'
+assert net_of('HV','T1',5) == 'HV_SW'
+assert net_of('HV','T1',6) == net_of('HV','J2',2) == 'GND'
 assert net_of('HV','T1',10) == net_of('HV','D1','A') == 'HV_RECT_A'
 assert net_of('HV','D1','K') == net_of('HV','J2',1) == 'HV_OUT_TODO'
+for net, pins in {
+    'HV_SW': [('T1',5), ('Q1',3)],
+    'CS': [('Q1',2), ('U1',6), ('R3',1)],
+    'GND': [('R3',2), ('C4',2), ('R10',2), ('R14',2), ('R16',2), ('R18',2)],
+    'HV_OUT_TODO': [('D1','K'), ('C4',1), ('R6',1), ('R11',1), ('R15',1), ('R17',1)],
+    'FB': [('R9',2), ('R10',1), ('U1',5)],
+    'OVP_SENSE': [('R13',2), ('R14',1), ('U2',4)],
+    'HV_RUN_TODO': [('U2',6), ('U1',10), ('R2',1)],
+}.items():
+    assert all(net_of('HV',ref,pin) == net for ref,pin in pins), net
 for ch in range(1,33):
     pin=34+ch if ch<=10 else ch-10
     expect=(f'TUBE_A_K{ch-1}' if ch<=10 else
