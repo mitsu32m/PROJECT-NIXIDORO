@@ -1,5 +1,7 @@
 # PWR Rev.A　配置前レビュー
 
+**次版の充電目標は[電池側1 A](Charge-1A.md)。** このフォルダーの回路図・BOM・計算書は変更前の250 mA案の検証記録。1 A対応には充電系とUSB共通経路の改版が必要。
+
 [回路図 PDF（4ページ）](PWR.pdf) · [KiCad プロジェクト](NIXIDORO_PWR_Design.kicad_pro) · [回路図](NIXIDORO_PWR_Design.kicad_sch) · [BOM](BOM.csv) · [電源計算](NIXIDORO_PWR_Calculations.md) · [端子と実装](Packages.md) · [ERC](ERC.txt)
 
 [PR #12](https://github.com/mitsu32m/PROJECT-NIXIDORO/pull/12) の [43614bc](https://github.com/mitsu32m/PROJECT-NIXIDORO/commit/43614bc4d05ebacd28d3f95d2b1842117f0bc86c) が比較元。対象は PWR のみ。KiCad 10 標準ライブラリを入れ、このフォルダーごと開く。
