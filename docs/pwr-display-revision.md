@@ -1,5 +1,8 @@
 # PWR改版設計　USB・電池共用の表示5 V
 
+> **2026-12-22 更新（確認済み方針）** — USB-Cの1.5 A広告では表示要求OFFの間だけ充電を許可し、表示要求ONで充電停止。3 A広告では表示と充電を同時に許可する。両方でUSB電圧・セル温度の保護を有効にする。1.5 Aでの同時運転に関する下段の記述は比較試算。
+> 実装版は [KiCad回路図](../hardware/pwr/RevA-display-review/NIXIDORO_PWR_Design.kicad_sch) と [計算・発注前確認](../hardware/pwr/RevA-display-review/NIXIDORO_PWR_Calculations.md)。切替時のUSB電流・充電停止応答はベンチ試験待ち。
+
 **採用案は、保護後USBを充電系と表示系へ分岐し、USBまたは保護セルを選ぶTPS2121の後段でTPS63070が表示電圧を安定化する構成。** Pico 2はBQ25185 SYSから従来どおり給電する。通常全灯＋250 mA充電は1.5 A広告時の設計目標。以下の低入力・高損失端では負荷予算と充電器の電圧余裕に条件が付く。
 
 ## 基準と負荷
