@@ -4,6 +4,8 @@
 
 [Rev.A 配置・配線前の設計書（全体条件表とHV電力段）](prelayout-design.md)
 
+[PWR改版設計・接続表・低圧ベンチ試験票](pwr-display-revision.md)
+
 ## Status
 - **CONFIRMED**: ユーザーが方針として決めた要件（電気的な検証完了を意味しない）
 - **PROPOSED**: 調査から有力だが未採用・未評価の案
