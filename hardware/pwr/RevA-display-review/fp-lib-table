@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "Nixi")(type "KiCad")(uri "${KIPRJMOD}/Nixi.pretty")(options "")(descr "TI land patterns")))
