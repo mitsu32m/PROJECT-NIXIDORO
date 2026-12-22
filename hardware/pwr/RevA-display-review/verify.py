@@ -11,7 +11,8 @@ base = Path(__file__).resolve().parent
 old, new = (ET.parse(p) for p in sys.argv[1:3])
 fp_dir = Path(sys.argv[3])
 parts = {c.get("ref"): c for c in new.findall("./components/comp")}
-assert set(parts) == {c.get("ref") for c in old.findall("./components/comp")}
+adds = {("R132","1"):"CTRL_3V3", ("R132","2"):"STAT1", ("R133","1"):"CTRL_3V3", ("R133","2"):"STAT2"}
+assert set(parts) - {"R132","R133"} == {c.get("ref") for c in old.findall("./components/comp")}
 with (base / "BOM.csv").open(encoding="utf-8-sig") as f:
     bom = {c["Ref"]: c for c in csv.DictReader(f) if c["KiCad Footprint"] != "外付"}
 assert set(parts) == set(bom)
@@ -30,7 +31,11 @@ for r, p, net in nodes(old):
     for n in mapping.get((r,p),[p]):
         orig[r,n].append((p,net))
 now = {(r,p):net for r,p,net in nodes(new)}
-assert set(orig) == set(now)
+assert set(orig).isdisjoint(adds)
+assert set(orig) | set(adds) == set(now)
+assert {k:now[k] for k in adds} == adds
+for ref,value in {"R10":"10k","R9":"44.2k","R121":"6.34k","R104":"4.7k","R105":"4.7k","R107":"4.7k","R132":"10k","R133":"10k"}.items():
+    assert parts[ref].findtext("value")==value, ref
 def canonical(net):
     if net.startswith("unconnected-"):
         return "NC"
@@ -44,7 +49,7 @@ def partitions(items):
         by_net[net].add(key)
     return {frozenset(group) for group in by_net.values()}
 
-assert partitions(now.items()) == partitions((key, v[0][1]) for key,v in orig.items())
+assert partitions((key,now[key]) for key in orig) == partitions((key, v[0][1]) for key,v in orig.items())
 with (base/"pin-net.csv").open("w",encoding="utf-8",newline="") as f:
     w = csv.writer(f,lineterminator="\n")
     w.writerow(["Reference","43614bc pins","43614bc net","New pin","New net","Connectivity"])
@@ -52,6 +57,9 @@ with (base/"pin-net.csv").open("w",encoding="utf-8",newline="") as f:
         nets = {v for p,v in values}
         assert len(nets) == 1 and canonical(values[0][1]) == canonical(now[key]), key
         w.writerow([key[0]," ".join(p for p,v in values),values[0][1],key[1],now[key],"PASS"])
+
+    for (ref,pin),net in sorted(adds.items()):
+        w.writerow([ref,"-","-",pin,net,"ADDED"])
 
 with (base/"pad-map.csv").open("w",encoding="utf-8",newline="") as f:
     w = csv.writer(f,lineterminator="\n")

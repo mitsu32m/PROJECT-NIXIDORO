@@ -63,7 +63,7 @@ R6,1,1.2k,Yageo,RC0603FR-071K2L,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標�
 R7,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R8,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R9,1,44.2k,Yageo,RC0603FR-0744K2L,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-0744K2L/727241
-R10,1,44.2k,Yageo,RC0603FR-0744K2L,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-0744K2L/727241
+R10,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,U3 ST推奨6～20kΩ。ILIMのR9は変更なし,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
 R11,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R12,1,53.6k,Susumu,RG1608P-5362-B-T5,Resistor_SMD:R_0603_1608Metric,0.1% 100mW,0603、FB設定誤差を制限,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/susumu/RG1608P-5362-B-T5/1240608
 R13,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,0.1% 100mW,0603、FB設定誤差を制限,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RT0603BRD0710KL/4340589
@@ -76,10 +76,10 @@ R19,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603�
 R101,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R102,1,1M,Yageo,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,"620,776",2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-071ML/726844
 R103,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
-R104,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
-R105,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
+R104,1,4.7k,Yageo,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,Pico要求線解放時のLOW保持。起動中の実電圧は要検証,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-074K7L/730159
+R105,1,4.7k,Yageo,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,Pico要求線解放時のLOW保持。起動中の実電圧は要検証,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-074K7L/730159
 R106,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
-R107,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
+R107,1,4.7k,Yageo,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,Pico要求線解放時のLOW保持。起動中の実電圧は要検証,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-074K7L/730159
 R108,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R109,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R110,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
@@ -93,7 +93,7 @@ R117,1,4.7M,Yageo,RC0603FR-074M7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603�
 R118,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
 R119,1,17.4k,Yageo,RC0603FR-0717K4L,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,"22,523",2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0717K4L/726981
 R120,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
-R121,1,5.49k,Yageo,RC0603FR-075K49L,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey US,未確認,2026-12-22,https://www.digikey.com/en/products/detail/yageo/RC0603FR-075K49L/730221
+R121,1,6.34k,Yageo,RC0603FR-076K34L,Resistor_SMD:R_0603_1608Metric,1% 100mW,J6低温側の遮断余裕を確保、TE R/T表と実測で要確認,DigiKey US,未確認,2026-12-22,https://www.digikey.com/en/products/detail/yageo/RC0603FR-076K34L/727320
 R122,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
 R123,1,1M,Yageo,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,"620,776",2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-071ML/726844
 R124,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
@@ -104,6 +104,8 @@ R128,1,47k,Yageo,RC0603FR-0747KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標
 R129,1,1M,Yageo,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,"620,776",2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-071ML/726844
 R130,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R131,1,47k,Yageo,RC0603FR-0747KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-0747KL/730200
+R132,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,STAT1 オープンドレインをCTRL_3V3へプルアップ、CTRLの二重実装に注意,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
+R133,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,STAT2 オープンドレインをCTRL_3V3へプルアップ、CTRLの二重実装に注意,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
 U1,1,TPS259533DSGR,TI,TPS259533DSGR,Nixi:TI_DSG0008A,TI_DSG0008A,eFuse active low,DigiKey JP,"2,658",2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/TPS259533DSGR/8597484
 U2,1,BQ25185DLHR,TI,BQ25185DLHR,Nixi:TI_DLH0010A,TI_DLH0010A,500mA設定、充電250mA,DigiKey JP,"8,466",2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/BQ25185DLHR/21769368
 U3,1,TPS2121RUXR,TI,TPS2121RUXR,Nixi:TI_RUX0012A,TI_RUX0012A,IN1 USB、IN2 CELL,DigiKey JP,"17,077",2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/TPS2121RUXR/9859001

@@ -402,3 +402,7 @@ U5,6,unconnected-(U5-~{INT}/OUT3-Pad6),6,unconnected-(U5-~{INT}/OUT3-Pad6),PASS
 U5,7,CC_LOW,7,CC_LOW,PASS
 U5,8,CC_OUT2,8,CC_OUT2,PASS
 U5,9,unconnected-(U5-ID-Pad9),9,unconnected-(U5-ID-Pad9),PASS
+R132,-,-,1,CTRL_3V3,ADDED
+R132,-,-,2,STAT1,ADDED
+R133,-,-,1,CTRL_3V3,ADDED
+R133,-,-,2,STAT2,ADDED
