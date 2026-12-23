@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "C:\\Users\\nakan\\OneDrive\\ドキュメント\\NIXIDORO\\PROJECT-NIXIDORO-repo\\hardware\\ctrl\\RevA-draft\\CTRL_RevA.kicad_sch")
-		(date "2026-11-15T19:23:57")
+		(source "CTRL_RevA.kicad_sch")
+		(date "2026-12-23T13:23:16")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -240,11 +240,11 @@
 		)
 		(comp
 			(ref "J2")
-			(value "PWR-CTRL power provisional")
+			(value "B5B-XH-A")
+			(footprint "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical")
 				(field
 					(name "Datasheet")
 				)
@@ -295,11 +295,11 @@
 		)
 		(comp
 			(ref "J3")
-			(value "PWR-CTRL signal provisional")
+			(value "B14B-XH-A")
+			(footprint "Connector_JST:JST_XH_B14B-XH-A_1x14_P2.50mm_Vertical")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "Connector_JST:JST_XH_B14B-XH-A_1x14_P2.50mm_Vertical")
 				(field
 					(name "Datasheet")
 				)
@@ -308,9 +308,9 @@
 				)
 			)
 			(libsource
-				(lib "Project")
-				(part "CONN10")
-				(description "")
+				(lib "Connector_Generic")
+				(part "Conn_01x14")
+				(description "Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			)
 			(property
 				(name "Sheetname")
@@ -319,6 +319,14 @@
 			(property
 				(name "Sheetfile")
 				(value "CTRL_RevA.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
 			)
 			(sheetpath
 				(names "/")
@@ -358,6 +366,18 @@
 						)
 						(pin
 							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
 						)
 					)
 				)
@@ -2038,13 +2058,17 @@
 	(variants)
 	(libparts
 		(libpart
-			(lib "Project")
-			(part "CONN10")
+			(lib "Connector_Generic")
+			(part "Conn_01x14")
+			(description "Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
 			(fields
 				(field
-					(name "Reference") "U")
+					(name "Reference") "J")
 				(field
-					(name "Value") "CONN10")
+					(name "Value") "Conn_01x14")
 				(field
 					(name "Footprint")
 				)
@@ -2052,58 +2076,77 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "1")
+					(name "Pin_1")
 					(type "passive")
 				)
 				(pin
 					(num "2")
-					(name "2")
+					(name "Pin_2")
 					(type "passive")
 				)
 				(pin
 					(num "3")
-					(name "3")
+					(name "Pin_3")
 					(type "passive")
 				)
 				(pin
 					(num "4")
-					(name "4")
+					(name "Pin_4")
 					(type "passive")
 				)
 				(pin
 					(num "5")
-					(name "5")
+					(name "Pin_5")
 					(type "passive")
 				)
 				(pin
 					(num "6")
-					(name "6")
+					(name "Pin_6")
 					(type "passive")
 				)
 				(pin
 					(num "7")
-					(name "7")
+					(name "Pin_7")
 					(type "passive")
 				)
 				(pin
 					(num "8")
-					(name "8")
+					(name "Pin_8")
 					(type "passive")
 				)
 				(pin
 					(num "9")
-					(name "9")
+					(name "Pin_9")
 					(type "passive")
 				)
 				(pin
 					(num "10")
-					(name "10")
+					(name "Pin_10")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "Pin_11")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "Pin_12")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "Pin_13")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "Pin_14")
 					(type "passive")
 				)
 			)
@@ -3002,6 +3045,10 @@
 	)
 	(libraries
 		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
 			(logical "Project")
 			(uri "${KIPRJMOD}/Project.kicad_sym")
 		)
@@ -3061,7 +3108,7 @@
 			(node
 				(ref "J3")
 				(pin "5")
-				(pinfunction "5_5")
+				(pinfunction "Pin_5_5")
 				(pintype "passive")
 			)
 			(node
@@ -3078,7 +3125,7 @@
 			(node
 				(ref "J3")
 				(pin "3")
-				(pinfunction "3_3")
+				(pinfunction "Pin_3_3")
 				(pintype "passive")
 			)
 			(node
@@ -3095,7 +3142,7 @@
 			(node
 				(ref "J3")
 				(pin "10")
-				(pinfunction "10_10")
+				(pinfunction "Pin_10_10")
 				(pintype "passive")
 			)
 			(node
@@ -3112,7 +3159,7 @@
 			(node
 				(ref "J3")
 				(pin "4")
-				(pinfunction "4_4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
@@ -3180,29 +3227,12 @@
 		)
 		(net
 			(code "10")
-			(name "/CHG_STAT1")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U1")
-				(pin "17")
-				(pinfunction "GP13_17")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "11")
-			(name "/CHG_STAT2")
+			(name "/CHG_ARM")
 			(class "Default")
 			(node
 				(ref "J3")
 				(pin "2")
-				(pinfunction "2_2")
+				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 			(node
@@ -3213,7 +3243,41 @@
 			)
 		)
 		(net
+			(code "11")
+			(name "/CHG_STAT_N")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "GP13_17")
+				(pintype "passive")
+			)
+		)
+		(net
 			(code "12")
+			(name "/DISPLAY_PG")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "12")
+				(pinfunction "Pin_12_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "GP15_20")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
 			(name "/ENC_A_N")
 			(class "Default")
 			(node
@@ -3230,7 +3294,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "14")
 			(name "/ENC_B_N")
 			(class "Default")
 			(node
@@ -3247,7 +3311,7 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "15")
 			(name "/ENC_SW_N")
 			(class "Default")
 			(node
@@ -3264,7 +3328,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "16")
 			(name "/GND")
 			(class "Default")
 			(node
@@ -3300,7 +3364,7 @@
 			(node
 				(ref "J3")
 				(pin "9")
-				(pinfunction "9_9")
+				(pinfunction "Pin_9_9")
 				(pintype "passive")
 			)
 			(node
@@ -3419,7 +3483,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "17")
 			(name "/HV_BL_3V3")
 			(class "Default")
 			(node
@@ -3436,7 +3500,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "18")
 			(name "/HV_BL_5V")
 			(class "Default")
 			(node
@@ -3459,7 +3523,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "19")
 			(name "/HV_CLK_3V3")
 			(class "Default")
 			(node
@@ -3476,7 +3540,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "20")
 			(name "/HV_CLK_5V")
 			(class "Default")
 			(node
@@ -3493,7 +3557,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "21")
 			(name "/HV_DATA_3V3")
 			(class "Default")
 			(node
@@ -3510,7 +3574,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "22")
 			(name "/HV_DATA_5V")
 			(class "Default")
 			(node
@@ -3527,13 +3591,13 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "23")
 			(name "/HV_EN_REQ")
 			(class "Default")
 			(node
 				(ref "J3")
 				(pin "7")
-				(pinfunction "7_7")
+				(pinfunction "Pin_7_7")
 				(pintype "passive")
 			)
 			(node
@@ -3544,13 +3608,13 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "24")
 			(name "/HV_FAULT_N")
 			(class "Default")
 			(node
 				(ref "J3")
 				(pin "8")
-				(pinfunction "8_8")
+				(pinfunction "Pin_8_8")
 				(pintype "passive")
 			)
 			(node
@@ -3561,7 +3625,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "25")
 			(name "/HV_LE_3V3")
 			(class "Default")
 			(node
@@ -3578,7 +3642,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "26")
 			(name "/HV_LE_5V")
 			(class "Default")
 			(node
@@ -3595,7 +3659,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "27")
 			(name "/HV_OUT_TODO")
 			(class "Default")
 			(node
@@ -3690,7 +3754,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "28")
 			(name "/HV_RETURN_TODO")
 			(class "Default")
 			(node
@@ -3701,7 +3765,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "29")
 			(name "/I2C_SCL")
 			(class "Default")
 			(node
@@ -3730,7 +3794,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "30")
 			(name "/I2C_SDA")
 			(class "Default")
 			(node
@@ -3759,7 +3823,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "31")
 			(name "/NEON_01_ANODE")
 			(class "Default")
 			(node
@@ -3770,7 +3834,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "32")
 			(name "/NEON_01_K")
 			(class "Default")
 			(node
@@ -3781,7 +3845,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "33")
 			(name "/NEON_02_ANODE")
 			(class "Default")
 			(node
@@ -3792,7 +3856,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "34")
 			(name "/NEON_02_K")
 			(class "Default")
 			(node
@@ -3803,7 +3867,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "35")
 			(name "/NEON_03_ANODE")
 			(class "Default")
 			(node
@@ -3814,7 +3878,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "36")
 			(name "/NEON_03_K")
 			(class "Default")
 			(node
@@ -3825,7 +3889,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "37")
 			(name "/NEON_04_ANODE")
 			(class "Default")
 			(node
@@ -3836,7 +3900,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "38")
 			(name "/NEON_04_K")
 			(class "Default")
 			(node
@@ -3847,7 +3911,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "39")
 			(name "/NEON_05_ANODE")
 			(class "Default")
 			(node
@@ -3858,7 +3922,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "40")
 			(name "/NEON_05_K")
 			(class "Default")
 			(node
@@ -3869,7 +3933,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "41")
 			(name "/NEON_06_ANODE")
 			(class "Default")
 			(node
@@ -3880,7 +3944,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "42")
 			(name "/NEON_06_K")
 			(class "Default")
 			(node
@@ -3891,7 +3955,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "43")
 			(name "/NEON_07_ANODE")
 			(class "Default")
 			(node
@@ -3902,7 +3966,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "44")
 			(name "/NEON_07_K")
 			(class "Default")
 			(node
@@ -3913,7 +3977,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "45")
 			(name "/NEON_08_ANODE")
 			(class "Default")
 			(node
@@ -3924,7 +3988,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "46")
 			(name "/NEON_08_K")
 			(class "Default")
 			(node
@@ -3935,7 +3999,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "47")
 			(name "/NEON_09_ANODE")
 			(class "Default")
 			(node
@@ -3946,7 +4010,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "48")
 			(name "/NEON_09_K")
 			(class "Default")
 			(node
@@ -3957,7 +4021,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "49")
 			(name "/NEON_10_ANODE")
 			(class "Default")
 			(node
@@ -3968,7 +4032,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "50")
 			(name "/NEON_10_K")
 			(class "Default")
 			(node
@@ -3979,7 +4043,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "51")
 			(name "/NEON_11_ANODE")
 			(class "Default")
 			(node
@@ -3990,7 +4054,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "52")
 			(name "/NEON_11_K")
 			(class "Default")
 			(node
@@ -4001,7 +4065,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "53")
 			(name "/NEON_12_ANODE")
 			(class "Default")
 			(node
@@ -4012,7 +4076,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "54")
 			(name "/NEON_12_K")
 			(class "Default")
 			(node
@@ -4023,9 +4087,15 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "55")
 			(name "/PICO_3V3")
 			(class "Default")
+			(node
+				(ref "J3")
+				(pin "11")
+				(pinfunction "Pin_11_11")
+				(pintype "passive")
+			)
 			(node
 				(ref "J5")
 				(pin "1")
@@ -4058,7 +4128,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "56")
 			(name "/PICO_VSYS")
 			(class "Default")
 			(node
@@ -4075,13 +4145,13 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "57")
 			(name "/PWR_5V_EN")
 			(class "Default")
 			(node
 				(ref "J3")
 				(pin "6")
-				(pinfunction "6_6")
+				(pinfunction "Pin_6_6")
 				(pintype "passive")
 			)
 			(node
@@ -4092,7 +4162,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "58")
 			(name "/RTC_BACKUP_TODO")
 			(class "Default")
 			(node
@@ -4103,7 +4173,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "59")
 			(name "/SHIFTER_OE_N_TODO")
 			(class "Default")
 			(node
@@ -4138,7 +4208,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "60")
 			(name "/SPEAKER_N")
 			(class "Default")
 			(node
@@ -4155,7 +4225,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "61")
 			(name "/SPEAKER_P")
 			(class "Default")
 			(node
@@ -4172,7 +4242,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "62")
 			(name "/SYS_TO_AMP")
 			(class "Default")
 			(node
@@ -4195,7 +4265,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "63")
 			(name "/SYS_TO_MCU")
 			(class "Default")
 			(node
@@ -4212,7 +4282,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "64")
 			(name "/TUBE_A_ANODE")
 			(class "Default")
 			(node
@@ -4223,7 +4293,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "65")
 			(name "/TUBE_A_K0")
 			(class "Default")
 			(node
@@ -4234,7 +4304,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "66")
 			(name "/TUBE_A_K1")
 			(class "Default")
 			(node
@@ -4245,7 +4315,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "67")
 			(name "/TUBE_A_K2")
 			(class "Default")
 			(node
@@ -4256,7 +4326,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "68")
 			(name "/TUBE_A_K3")
 			(class "Default")
 			(node
@@ -4267,7 +4337,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "69")
 			(name "/TUBE_A_K4")
 			(class "Default")
 			(node
@@ -4278,7 +4348,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "70")
 			(name "/TUBE_A_K5")
 			(class "Default")
 			(node
@@ -4289,7 +4359,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "71")
 			(name "/TUBE_A_K6")
 			(class "Default")
 			(node
@@ -4300,7 +4370,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "72")
 			(name "/TUBE_A_K7")
 			(class "Default")
 			(node
@@ -4311,7 +4381,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "73")
 			(name "/TUBE_A_K8")
 			(class "Default")
 			(node
@@ -4322,7 +4392,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "74")
 			(name "/TUBE_A_K9")
 			(class "Default")
 			(node
@@ -4333,7 +4403,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "75")
 			(name "/TUBE_B_ANODE")
 			(class "Default")
 			(node
@@ -4344,7 +4414,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "76")
 			(name "/TUBE_B_K0")
 			(class "Default")
 			(node
@@ -4355,7 +4425,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "77")
 			(name "/TUBE_B_K1")
 			(class "Default")
 			(node
@@ -4366,7 +4436,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "78")
 			(name "/TUBE_B_K2")
 			(class "Default")
 			(node
@@ -4377,7 +4447,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "79")
 			(name "/TUBE_B_K3")
 			(class "Default")
 			(node
@@ -4388,7 +4458,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "80")
 			(name "/TUBE_B_K4")
 			(class "Default")
 			(node
@@ -4399,7 +4469,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "81")
 			(name "/TUBE_B_K5")
 			(class "Default")
 			(node
@@ -4410,7 +4480,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "82")
 			(name "/TUBE_B_K6")
 			(class "Default")
 			(node
@@ -4421,7 +4491,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "83")
 			(name "/TUBE_B_K7")
 			(class "Default")
 			(node
@@ -4432,7 +4502,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "84")
 			(name "/TUBE_B_K8")
 			(class "Default")
 			(node
@@ -4443,7 +4513,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "85")
 			(name "/TUBE_B_K9")
 			(class "Default")
 			(node
@@ -4454,7 +4524,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "86")
 			(name "/UI_ACTION_N")
 			(class "Default")
 			(node
@@ -4471,7 +4541,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "87")
 			(name "/UI_NEXT_L_N")
 			(class "Default")
 			(node
@@ -4488,7 +4558,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "88")
 			(name "/UI_NEXT_R_N")
 			(class "Default")
 			(node
@@ -4505,7 +4575,41 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "89")
+			(name "/USB_3A")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "14")
+				(pinfunction "Pin_14_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "29")
+				(pinfunction "GP22_29")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "90")
+			(name "/USB_OK")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "13")
+				(pinfunction "Pin_13_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "GP18_24")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "91")
 			(name "unconnected-(U1-3V3_EN-Pad37)")
 			(class "Default")
 			(node
@@ -4516,46 +4620,13 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "92")
 			(name "unconnected-(U1-ADC_VREF-Pad35)")
 			(class "Default")
 			(node
 				(ref "U1")
 				(pin "35")
 				(pinfunction "ADC_VREF_35")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "90")
-			(name "unconnected-(U1-GP15-Pad20)")
-			(class "Default")
-			(node
-				(ref "U1")
-				(pin "20")
-				(pinfunction "GP15_20")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "91")
-			(name "unconnected-(U1-GP18-Pad24)")
-			(class "Default")
-			(node
-				(ref "U1")
-				(pin "24")
-				(pinfunction "GP18_24")
-				(pintype "passive+no_connect")
-			)
-		)
-		(net
-			(code "92")
-			(name "unconnected-(U1-GP22-Pad29)")
-			(class "Default")
-			(node
-				(ref "U1")
-				(pin "29")
-				(pinfunction "GP22_29")
 				(pintype "passive+no_connect")
 			)
 		)
