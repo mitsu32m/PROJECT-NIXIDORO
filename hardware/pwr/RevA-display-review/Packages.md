@@ -1,6 +1,6 @@
 # シンボル、端子番号、実装開口の照合
 
-[回路図](PWR.pdf) · [全179部品の番号照合](pad-map.csv) · [旧ピンと新ピンの全接続](pin-net.csv) · [BOM](BOM.csv)
+[回路図](PWR.pdf) · [全209部品の番号照合](pad-map.csv) · [旧ピンと新ピンの全接続](pin-net.csv) · [BOM](BOM.csv)
 
 ## ライブラリの採否
 
@@ -15,12 +15,15 @@ KiCad 10.0.4標準のDevice、Connector、Connector_Generic、74xGxx、Power_Pro
 |---|---|---|
 |入力・電源|10 IN|1 VACと24 VBUSを保護後へ、2 ACDRV・3 D+・4 D−はNC。6 OTG=GND|
 |許可・状態|4 CE、9/3 STAT1/2|9 CEnはQ1.D、5 STATnはR132とJ3.1、7 PGnはR133とU124入力。各10 kΩ|
-|充電定数|7 ILIM/VSET、8 ISET、6 TS/MR|8 ILIM→R5、10 ICHG→R6、12 VSET→R20、11 TS→J5.3・R21|
+|充電定数|7 ILIM/VSET、8 ISET、6 TS/MR|8 ILIM→R5、10 ICHG→R6、12 VSET→R20/23/24/25、11 TS→J5.3・R21|
 |電池・SYS|2 BAT、1 SYS|13/14 CELL_BAT、15/16 SYS_BUS。L2.2はSYS、L2.1は19/20 SW|
 |降圧電源|なし|21 BTST→C19→SW、22 REGN→C28/29・R21、23 PMID→C25～27|
 |GND|5とEP11|17/18とEP25。25は中央露出金属の設計内番号|
 
-U126/127は標準74LVC1G175のCLK1、GND2、D3、Q4、VCC5、CLRn6。Q101はゲート閾値による不在判定をやめたため削除。ほかのMOSFETは維持。U3.5はCC直結から経路許可反転へ。J3とR132/133、U5.7/8、R101～103、U106～108とU115は新しい許可論理に合わせて変更。R5/6は設定側を1番に統一。pin-net.csvは9454edd比、NC正規化。369端子同一、24変更、U2旧番号11件は置換、162追加、3削除。以下の合成・重複番号の比較基準は43614bc。
+U126/127/133/134は標準74LVC1G175のCLK1、GND2、D3、Q4、VCC5、CLRn6。Q101はゲート閾値による不在判定をやめたため削除。ほかのMOSFETは維持。U3.5はCC直結から経路許可反転へ。J3とR132/133、U5.7/8、R101～103、U106～108とU115は新しい許可論理に合わせて変更。R5/6は設定側を1番に統一。pin-net.csvは案C 3a37797比、NC正規化。538端子同一、19端子は同名ネットで部品・値変更、9端子は接続変更、84端子追加。以下の合成・重複番号の比較基準は43614bc。
+
+- U109/122は標準74LVC1G06を元にローカル版を作成。標準で省かれた1番NCを明示。TI DBVの2入力、3 GND、4オープンドレイン、5 VCCを使用。U132/137は標準74LVC1G17、U135/136/138は74LVC1G08。
+- D103/104は双方向のDPY-2。D105/106はSOD-123の帯側1=Kが要求信号側、2=Aが放電抵抗側。J5はB4P-VHの4極、端子1からBAT+、BAT−、TS、センサー戻り。物理ハーネスの向きと圧着は試作前に照合。
 
 ## 電力端子の対応
 
@@ -64,7 +67,8 @@ kicad-cli sch export netlist --format kicadxml -o CTRL.xml ../../ctrl/RevA-draft
 python verify.py PWR.xml CTRL.xml "$KICAD10_FOOTPRINT_DIR"
 python budget.py
 python review_limits.py
+python review_d.py
 kicad-cli sch export pdf -o PWR.pdf NIXIDORO_PWR_Design.kicad_sch
 ```
 
-verify.pyはBOM・R22のDNP・全566端子・パッド集合・J2/J3・Pico物理端子と、ゲート接続から512入力組合せでのクリア条件とエッジ前後を確認。独立変数とした信号の一部は実際には同時に成立しない。静的論理であり、POR・時定数・アナログ過渡・短い競合は対象外。
+verify.pyはBOM・R22のDNP・全650端子・パッド集合・J2/J3・Pico物理端子と、ゲート接続から1024入力組合せでのクリア条件と27のイベント列を確認。独立変数とした信号の一部は実際には同時に成立しない。理想論理・離散イベントの検査であり、POR・時定数・アナログ過渡・短い競合は対象外。

@@ -26,7 +26,7 @@ bom={a[0]:a for a in rows("BOM.csv") if a[5]!="外付"}
 expected={(r,p):v for r,p,old,v,kind in rows("pin-net.csv") if v}
 actual={(r,p):v for r,pins in n.items() for p,v in pins.items()}
 assert actual==expected,actual.items()^expected.items()
-assert set(c)==set(bom) and len(c)==179
+assert set(c)==set(bom) and len(c)==209
 def pads(f):
     lib,name=f.split(":")
     base=here if lib=="Nixi" else Path(sys.argv[3])
@@ -53,33 +53,78 @@ assert len(set(m["J3"].values()))==14
 # Evaluate the exported gate network (ideal events, no analog delay model).
 ops={"04":lambda a:not a,"14":lambda a:not a,"17":bool,"08":lambda a,b:a and b,
      "11":lambda a,b,d:a and b and d,"32":lambda a,b:a or b,"02":lambda a,b:not(a or b)}
-def evaluate(a,b,u,t,d,arm,ready,absent,bat):
+def evaluate(a,b,u,t,d,arm,ready,absent,bat,flt,delay):
     sig=dict(CC1_OD=a,CC2_OD=b,USB_PATH_OK=u,TEMP_NOT_HOT=t,TEMP_NOT_COLD=t,
              PWR_5V_EN=d,CHG_ARM=arm,BQ_PG_N=not ready,VBUS_SEEN=not absent,
-             BAT_OK=bat,DISPLAY_PG=False,HV_EN_REQ=False,DISP_RC=d,ARM_RC=arm)
+             BAT_OK=bat,DISPLAY_PG=False,HV_EN_REQ=False,DISP_RC=delay[0],ARM_RC=delay[1],EFUSE_FLT_N=flt,ADC_SENSE_EN=False)
     for _ in range(12):
-        for i in range(101,132):
+        for i in range(101,139):
             r="U"+str(i)
             g=c[r].findtext("value").removeprefix("SN74LVC1G")
             if g not in ops: continue
-            pins={"11":"136","04":"2","14":"2","17":"2"}.get(g,"12")
+            pins={"11":"136","06":"2","04":"2","14":"2","17":"2"}.get(g,"12")
             if all(n[r][k] in sig for k in pins):
                 sig[n[r]["4"]]=ops[g](*(sig[n[r][k]] for k in pins))
     return sig
 
-def step(r,s,old,edge):
-    p=n[r]
-    assert c[r].findtext("value")=="SN74LVC1G175" and p["3"]=="CTRL_3V3"
-    return s[p["6"]] and (old or edge)
+# Rising edges, /CLR priority and Q are taken from XML. No propagation,
+# metastability, analog ramps, or undefined power-up states are modeled.
+assert n["J5"]=={"1":"CELL_BAT","2":"GND","3":"CELL_TS","4":"GND"}
+for r in ("Q102","Q104","Q106"):assert n[r]["1"]=="ADC_GATES"
+assert n["R10"]["1"]=="DISPLAY_EN"
+for r in ("U109","U122"):assert c[r].findtext("value")=="SN74LVC1G06"
+ops["06"]=lambda a:not a
+ffs=["U133","U134","U126","U127"]
+def tick(params,last=None,delay=(False,False)):
+    a,b,u,t,d,arm,ready,absent,bat,flt=params
+    s=evaluate(a,b,u,t,d,arm,ready,absent,bat,flt,delay)
+    s["CTRL_3V3"]=True
+    last=last or {}
+    for r in ffs:
+        p=n[r]
+        assert c[r].findtext("value")=="SN74LVC1G175"
+        clk,data,q,clr=[p[k] for k in "1346"]
+        rising=s[clk] and not last.get(clk,False)
+        s[q]=s[clr] and (s[data] if rising else last.get(q,False))
+    return s
+
 cases=0
-for a,b,u,t,d,arm,ready,absent,bat in itertools.product([False,True],repeat=9):
-    s=evaluate(a,b,u,t,d,arm,ready,absent,bat)
-    for r,wanted in [("U126",d and t and ((u and not a) or (absent and bat))),
-                     ("U127",arm and ready and t and u and not a and (not b or not d))]:
-        assert step(r,s,False,True)==wanted
-        assert step(r,s,True,False)==wanted
-        assert not step(r,s,False,False)
-    assert s["USB_PATH_DISABLE"]==(a or not u)
-    assert s["BAT_PATH_DISABLE"]==(not(absent and bat))
+for v in itertools.product([False,True],repeat=10):
+    a,b,u,t,d,arm,ready,absent,bat,flt=v
+    usb=u and flt and not a
+    battery=absent and bat
+    start=tick(v)
+    assert not (start["DISPLAY_EN"] or start["CHARGE_ALLOW"])
+    s=tick(v,start,(d,arm))
+    assert s["DISPLAY_EN"]==(d and t and (usb or battery))
+    assert s["CHARGE_ALLOW"]==(arm and ready and t and usb and (not b or not d))
+    assert s["USB_PATH_DISABLE"]== (not usb)
+    assert s["BAT_PATH_DISABLE"]== (not battery)
     cases+=1
-print(f"PASS {len(c)} refs incl. DNP, {len(actual)} pins, BOM, pad sets, CTRL J2/J3, {cases} logic cases")
+paths=0
+for channel,request,faults in [("DISPLAY_EN",4,[0,2,3,9]),("CHARGE_ALLOW",5,[0,2,3,6,9])]:
+    for ix,when in itertools.product(faults,["before","during","running"]):
+        good=[False,False,True,True,False,False,True,False,False,True]
+        good[request]=True
+        bad=good.copy()
+        bad[ix]=not good[ix]
+        low=good.copy()
+        low[request]=False
+        waiting=(False,False)
+        charged=(good[4],good[5])
+        s=tick(low)
+        s=tick(bad if when=="before" else good,s)
+        if when=="running":
+            s=tick(good,s,charged)
+            assert s[channel]
+        s=tick(bad,s,charged if when=="running" else waiting)
+        assert not s[channel]
+        s=tick(good,s,charged if when=="running" else waiting)
+        s=tick(good,s,charged)
+        assert not s[channel]
+        s=tick(low,s,waiting)
+        s=tick(good,s,waiting)
+        s=tick(good,s,charged)
+        assert s[channel]
+        paths+=1
+print(f"PASS {len(c)} refs incl. DNP, {len(actual)} pins, BOM, pad sets, CTRL J2/J3, {cases} logic cases, {paths} trip/recovery sequences")

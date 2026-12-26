@@ -1,4 +1,4 @@
-ERC report (2026-12-23T13:30:19, Encoding UTF8)
+ERC report (2026-12-26T14:03:47, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -10,6 +10,8 @@ Report includes: Errors, Warnings
 ***** Sheet /ADC isolation and board interfaces/
 
 ***** Sheet /Request timing and fault memory/
+
+***** Sheet /Input protection and conditioning/
 
  ** ERC messages: 0  Errors 0  Warnings 0
 

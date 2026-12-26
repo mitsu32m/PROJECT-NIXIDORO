@@ -1,4 +1,4 @@
-(kicad_sch(version 20260306)(generator "eeschema")(generator_version "10.0")(uuid "2f3d0149-c94c-5ee1-aed2-c45d1ec9959f")(paper "A2")(title_block(title "Display interlock and charge permission")(rev "A / C")(company "PROJECT-NIXIDORO"))(lib_symbols (symbol "74xGxx:74LVC1G08"
+(kicad_sch(version 20260306)(generator "eeschema")(generator_version "10.0")(uuid "2f3d0149-c94c-5ee1-aed2-c45d1ec9959f")(paper "A2")(title_block(title "Display interlock and charge permission")(rev "A / D")(company "PROJECT-NIXIDORO"))(lib_symbols (symbol "74xGxx:74LVC1G08"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -460,7 +460,7 @@
 		)
 		(embedded_fonts no)
 	)
-(symbol "74xGxx:74LVC1G04"
+(symbol "Nixi:74LVC1G06_DBV"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -476,8 +476,8 @@
 				)
 			)
 		)
-		(property "Value" "74LVC1G04"
-			(at 5.08 -7.62 0)
+		(property "Value" "74LVC1G06_DBV"
+			(at 2.54 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -497,7 +497,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf"
+		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -508,7 +508,7 @@
 				)
 			)
 		)
-		(property "Description" "Single NOT Gate, Low-Voltage CMOS"
+		(property "Description" "Single NOT Gate, Open Drain, Low-Voltage CMOS"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -519,7 +519,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "Single Gate NOT LVC CMOS"
+		(property "ki_keywords" "Single Gate NOT LVC CMOS Open Drain"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -530,7 +530,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
+		(property "ki_fp_filters" "SOT* SG-*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -541,7 +541,7 @@
 				)
 			)
 		)
-		(symbol "74LVC1G04_0_1"
+		(symbol "74LVC1G06_DBV_0_1"
 			(polyline
 				(pts
 					(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
@@ -554,8 +554,32 @@
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -3.81 -1.27) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy -3.81 0) (xy -2.54 -1.27) (xy -1.27 0) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 		)
-		(symbol "74LVC1G04_1_1"
+		(symbol "74LVC1G06_DBV_1_1"
 			(pin no_connect line
 				(at -7.62 2.54 0)
 				(length 2.54)
@@ -575,7 +599,7 @@
 					)
 				)
 			)
-			(pin input line
+(pin input line
 				(at -15.24 0 0)
 				(length 7.62)
 				(name ""
@@ -611,224 +635,7 @@
 					)
 				)
 			)
-			(pin output inverted
-				(at 12.7 0 180)
-				(length 7.62)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -5.08 10.16 270)
-				(length 5.08)
-				(name "VCC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-(symbol "74xGxx:74LVC1G14"
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 0 3.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "74LVC1G14"
-			(at 0 -3.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
-			(at 0 -6.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Single Schmitt NOT Gate, Low-Voltage CMOS"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "Single Gate NOT Schmitt LVC CMOS"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "SOT?23* SOT?553*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "74LVC1G14_0_1"
-			(polyline
-				(pts
-					(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-		)
-		(symbol "74LVC1G14_1_1"
-			(polyline
-				(pts
-					(xy -3.81 -1.27) (xy -1.27 -1.27) (xy -1.27 1.27)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.27) (xy -2.54 1.27) (xy 0 1.27)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(pin no_connect line
-				(at -7.62 5.08 180)
-				(length 5.08)
-				(hide yes)
-				(name "NC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -15.24 0 0)
-				(length 7.62)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -5.08 -10.16 90)
-				(length 5.08)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
+			(pin open_collector inverted
 				(at 12.7 0 180)
 				(length 7.62)
 				(name ""
@@ -1443,6 +1250,196 @@
 		)
 		(embedded_fonts no)
 	)
+(symbol "74xGxx:74LVC1G04"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LVC1G04"
+			(at 5.08 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single NOT Gate, Low-Voltage CMOS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Single Gate NOT LVC CMOS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "74LVC1G04_0_1"
+			(polyline
+				(pts
+					(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "74LVC1G04_1_1"
+			(pin no_connect line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(hide yes)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 0 0)
+				(length 7.62)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -10.16 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at 12.7 0 180)
+				(length 7.62)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 10.16 270)
+				(length 5.08)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 (symbol "Transistor_FET:Q_NMOS_GSD"
 		(pin_names
 			(offset 0)
@@ -1745,13 +1742,13 @@
 		(embedded_fonts no)
 	))
 (text "Display interlock and charge permission"(at 21.59 21.59 0)(effects(font(size 3.4 3.4))(justify left))(uuid "983e94aa-aa73-5464-b162-54fbfa9c97ed"))
-(text "PROJECT-NIXIDORO    /    PWR    /    Rev.A     •     C   /   1 A CC target     •     4.10 V CV     •     R22 not fitted"(at 21.59 30.48 0)(effects(font(size 1.55 1.55))(justify left))(uuid "d730d763-2bbc-5659-8c82-d1b8e486c060"))
+(text "PROJECT-NIXIDORO    /    PWR    /    Rev.A     •     D   /   1 A CC target     •     4.10 V CV     •     R22 not fitted"(at 21.59 30.48 0)(effects(font(size 1.55 1.55))(justify left))(uuid "d730d763-2bbc-5659-8c82-d1b8e486c060"))
 (text "Source qualification"(at 24.13 52.07 0)(effects(font(size 3.35 3.35))(justify left))(uuid "4ba583c2-2c23-5756-82ef-04439ecb2194"))
 (symbol(lib_id "74xGxx:74LVC1G08")(at 69.85 85.09 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "4b047e99-a480-5bb2-bd2e-aecf7f6aea41")(property "Reference" "U103" (at 81.28 74.93 0)(effects(font(size 1.4 1.4))))(property "Value" "SN74LVC1G08" (at 81.28 77.47 0)(effects(font(size 1.25 1.25))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 69.85 85.09 0)(effects(font(size 1.4 1.4))(hide yes)))(pin "1"(uuid "70b3a5a6-1b1c-5417-a3ac-1150c2d9c2db"))(pin "2"(uuid "3bba3d16-ab79-5f64-b378-ea25514bb6d5"))(pin "3"(uuid "c3aa9766-0621-5ef3-9324-253b2ef80180"))(pin "4"(uuid "c4ef596c-720f-5895-a728-71e2867d585b"))(pin "5"(uuid "e828ba58-aa35-5897-a325-60c3f3a58240"))(instances(project "NIXIDORO_PWR_Design"(path "/c00e7e9d-7ea2-4ddd-8529-b08cfbbbe309/2f3d0149-c94c-5ee1-aed2-c45d1ec9959f"(reference "U103")(unit 1)))))
 (symbol(lib_id "74xGxx:74LVC1G08")(at 69.85 138.43 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "706a8419-df02-52c8-961b-bba406a01cb8")(property "Reference" "U104" (at 81.28 129.54 0)(effects(font(size 1.4 1.4))))(property "Value" "SN74LVC1G08" (at 81.28 132.08 0)(effects(font(size 1.25 1.25))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 69.85 138.43 0)(effects(font(size 1.4 1.4))(hide yes)))(pin "1"(uuid "8d9bc647-3811-54e2-ae69-6e03b2ad7ba3"))(pin "2"(uuid "11833a11-9c11-533b-8d10-c69fc7d484c5"))(pin "3"(uuid "fe915922-924c-5d62-a845-72a0efb2a0a2"))(pin "4"(uuid "318be6ff-2f18-58c5-a957-85e1f8e37132"))(pin "5"(uuid "547ad68c-740e-5205-a096-d55ded182733"))(instances(project "NIXIDORO_PWR_Design"(path "/c00e7e9d-7ea2-4ddd-8529-b08cfbbbe309/2f3d0149-c94c-5ee1-aed2-c45d1ec9959f"(reference "U104")(unit 1)))))
 (symbol(lib_id "74xGxx:74LVC1G32")(at 172.72 110.49 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "17503583-7db7-578a-a628-9420f1b31a26")(property "Reference" "U105" (at 184.15 100.33 0)(effects(font(size 1.4 1.4))))(property "Value" "SN74LVC1G32" (at 184.15 102.87 0)(effects(font(size 1.25 1.25))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 172.72 110.49 0)(effects(font(size 1.4 1.4))(hide yes)))(pin "1"(uuid "a879080c-d12f-5580-86da-8bcc825c980e"))(pin "2"(uuid "b21d407c-cb59-5186-a63b-1ee7bc4c96cb"))(pin "3"(uuid "45640a43-feb7-5cfd-b434-255bc79cbaba"))(pin "4"(uuid "d1e13d12-c170-510f-ae68-0ccbb2120b6b"))(pin "5"(uuid "867e2c5b-d931-55bc-8e65-602e882e532a"))(instances(project "NIXIDORO_PWR_Design"(path "/c00e7e9d-7ea2-4ddd-8529-b08cfbbbe309/2f3d0149-c94c-5ee1-aed2-c45d1ec9959f"(reference "U105")(unit 1)))))
-(symbol(lib_id "74xGxx:74LVC1G04")(at 173.99 172.72 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "74924009-97ed-591e-9eb5-aee28648c687")(property "Reference" "U109" (at 185.42 162.56 0)(effects(font(size 1.4 1.4))))(property "Value" "SN74LVC1G04" (at 185.42 166.37 0)(effects(font(size 1.25 1.25))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 173.99 172.72 0)(effects(font(size 1.4 1.4))(hide yes)))(pin "1"(uuid "f501ecc7-1a14-5a17-b040-7a47a3a8faad"))(pin "2"(uuid "4687088d-81c3-597d-81c5-b172d674c862"))(pin "3"(uuid "73c6feb8-c313-5661-99fc-9d5a781bc403"))(pin "4"(uuid "ac52eff7-5dbc-5160-8bbe-3026ed35dc29"))(pin "5"(uuid "ddd4038b-3f95-5b36-98d4-d2cf22176141"))(instances(project "NIXIDORO_PWR_Design"(path "/c00e7e9d-7ea2-4ddd-8529-b08cfbbbe309/2f3d0149-c94c-5ee1-aed2-c45d1ec9959f"(reference "U109")(unit 1)))))
-(symbol(lib_id "74xGxx:74LVC1G14")(at 302.26 172.72 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "ba50b903-5e61-50c4-86bd-176b7abcdecd")(property "Reference" "U122" (at 312.42 162.56 0)(effects(font(size 1.4 1.4))))(property "Value" "SN74LVC1G14" (at 312.42 166.37 0)(effects(font(size 1.25 1.25))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 302.26 172.72 0)(effects(font(size 1.4 1.4))(hide yes)))(pin "1"(uuid "bafe6d2f-3d7b-5215-8c72-3180b3a53d2b"))(pin "2"(uuid "2b492e57-af38-5e15-af5d-fc6b855dc70e"))(pin "3"(uuid "110accc0-053e-54c8-95f1-5b8147e001ca"))(pin "4"(uuid "6973bd77-145d-541f-a6f4-bddd42f34f9e"))(pin "5"(uuid "103a1ed2-f2d4-5b73-be49-d1dfe93f5780"))(instances(project "NIXIDORO_PWR_Design"(path "/c00e7e9d-7ea2-4ddd-8529-b08cfbbbe309/2f3d0149-c94c-5ee1-aed2-c45d1ec9959f"(reference "U122")(unit 1)))))
+(symbol(lib_id "Nixi:74LVC1G06_DBV")(at 173.99 172.72 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "74924009-97ed-591e-9eb5-aee28648c687")(property "Reference" "U109" (at 185.42 162.56 0)(effects(font(size 1.4 1.4))))(property "Value" "SN74LVC1G06" (at 185.42 166.37 0)(effects(font(size 1.25 1.25))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 173.99 172.72 0)(effects(font(size 1.4 1.4))(hide yes)))(pin "1"(uuid "f501ecc7-1a14-5a17-b040-7a47a3a8faad"))(pin "2"(uuid "4687088d-81c3-597d-81c5-b172d674c862"))(pin "3"(uuid "73c6feb8-c313-5661-99fc-9d5a781bc403"))(pin "4"(uuid "ac52eff7-5dbc-5160-8bbe-3026ed35dc29"))(pin "5"(uuid "ddd4038b-3f95-5b36-98d4-d2cf22176141"))(instances(project "NIXIDORO_PWR_Design"(path "/c00e7e9d-7ea2-4ddd-8529-b08cfbbbe309/2f3d0149-c94c-5ee1-aed2-c45d1ec9959f"(reference "U109")(unit 1)))))
+(symbol(lib_id "Nixi:74LVC1G06_DBV")(at 302.26 172.72 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "ba50b903-5e61-50c4-86bd-176b7abcdecd")(property "Reference" "U122" (at 312.42 162.56 0)(effects(font(size 1.4 1.4))))(property "Value" "SN74LVC1G06" (at 312.42 166.37 0)(effects(font(size 1.25 1.25))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 302.26 172.72 0)(effects(font(size 1.4 1.4))(hide yes)))(pin "1"(uuid "bafe6d2f-3d7b-5215-8c72-3180b3a53d2b"))(pin "2"(uuid "2b492e57-af38-5e15-af5d-fc6b855dc70e"))(pin "3"(uuid "110accc0-053e-54c8-95f1-5b8147e001ca"))(pin "4"(uuid "6973bd77-145d-541f-a6f4-bddd42f34f9e"))(pin "5"(uuid "103a1ed2-f2d4-5b73-be49-d1dfe93f5780"))(instances(project "NIXIDORO_PWR_Design"(path "/c00e7e9d-7ea2-4ddd-8529-b08cfbbbe309/2f3d0149-c94c-5ee1-aed2-c45d1ec9959f"(reference "U122")(unit 1)))))
 (symbol(lib_id "74xGxx:74LVC1G17")(at 454.66 173.99 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "d994d0ce-a12b-5cb6-802b-580f43414292")(property "Reference" "U123" (at 466.09 163.83 0)(effects(font(size 1.4 1.4))))(property "Value" "SN74LVC1G17" (at 466.09 167.64 0)(effects(font(size 1.25 1.25))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 454.66 173.99 0)(effects(font(size 1.4 1.4))(hide yes)))(pin "1"(uuid "7625f9cc-c206-5dcc-9f94-339cbd989c9c"))(pin "2"(uuid "41e833b0-c7a8-57ad-8fdd-4ab8d8737920"))(pin "3"(uuid "2ffd38be-6f53-5471-8f04-c6647e3127d8"))(pin "4"(uuid "64954bb3-4372-56f8-b1cf-823a23ac6022"))(pin "5"(uuid "43ef0572-d9c6-560b-80c3-05fdee78f521"))(instances(project "NIXIDORO_PWR_Design"(path "/c00e7e9d-7ea2-4ddd-8529-b08cfbbbe309/2f3d0149-c94c-5ee1-aed2-c45d1ec9959f"(reference "U123")(unit 1)))))
 (text "MUX inhibits"(at 29.21 176.53 0)(effects(font(size 2.4 2.4))(justify left))(uuid "76da5d88-1edf-5fd2-8aeb-fab82e3e9a60"))
 (wire(pts(xy 82.55 85.09)(xy 127.0 85.09))(stroke(width 0)(type default))(uuid "c8abf47f-a4ba-515b-823b-ba428c053ba2"))
@@ -1807,7 +1804,7 @@
 (wire(pts(xy 54.61 82.55)(xy 50.8 82.55))(stroke(width 0)(type default))(uuid "46aec2b5-2e7d-5997-b24a-727d926796d0"))
 (global_label "USB_OK"(shape bidirectional)(at 50.8 82.55 180)(effects(font(size 1.16 1.16))(justify right))(uuid "214e534b-362b-5619-bed5-7b34441e54e0"))
 (wire(pts(xy 54.61 87.63)(xy 50.8 87.63))(stroke(width 0)(type default))(uuid "f69663c2-4e8a-564c-b726-64e5ef987336"))
-(global_label "USB_PATH_OK"(shape bidirectional)(at 50.8 87.63 180)(effects(font(size 1.16 1.16))(justify right))(uuid "aa259c0c-3d47-59db-8f0e-995d1075d555"))
+(global_label "USB_HEALTH"(shape bidirectional)(at 50.8 87.63 180)(effects(font(size 1.16 1.16))(justify right))(uuid "aa259c0c-3d47-59db-8f0e-995d1075d555"))
 (wire(pts(xy 69.85 95.25)(xy 69.85 99.06))(stroke(width 0)(type default))(uuid "353d398d-9025-570f-8039-8abb5cb3f7cf"))
 (global_label "GND"(shape bidirectional)(at 69.85 99.06 0)(effects(font(size 1.16 1.16))(justify left))(uuid "9f750a49-6ea4-56a9-b2d7-3be0ac43dc17"))
 (wire(pts(xy 82.55 85.09)(xy 82.55 82.55))(stroke(width 0)(type default))(uuid "fda51ae0-cee4-52ef-a818-ba393c169c9b"))
@@ -1905,7 +1902,7 @@
 (wire(pts(xy 350.52 261.62)(xy 350.52 265.43))(stroke(width 0)(type default))(uuid "5c66bf83-2869-54b6-a77b-d318d83b7b20"))
 (global_label "GND"(shape bidirectional)(at 350.52 265.43 0)(effects(font(size 1.16 1.16))(justify left))(uuid "d4fe7aec-96db-50e0-91c2-52dd3b4fe40b"))
 (wire(pts(xy 335.28 256.54)(xy 331.47 256.54))(stroke(width 0)(type default))(uuid "ed0771aa-d9c1-5ebb-9a6c-362cef4db2fa"))
-(global_label "USB_PATH_OK"(shape bidirectional)(at 331.47 256.54 180)(effects(font(size 1.16 1.16))(justify right))(uuid "bf77c96c-f5c9-5d0c-814a-5d34d0201f30"))
+(global_label "USB_HEALTH"(shape bidirectional)(at 331.47 256.54 180)(effects(font(size 1.16 1.16))(justify right))(uuid "bf77c96c-f5c9-5d0c-814a-5d34d0201f30"))
 (wire(pts(xy 363.22 251.46)(xy 367.03 251.46))(stroke(width 0)(type default))(uuid "a391a9dd-dfca-5cfb-b8d8-4726c32d5e10"))
 (global_label "CHG_VALID"(shape bidirectional)(at 367.03 251.46 0)(effects(font(size 1.16 1.16))(justify left))(uuid "670c606d-b6cb-5eda-8e77-13c1cc59e30a"))
 (wire(pts(xy 350.52 241.3)(xy 350.52 237.49))(stroke(width 0)(type default))(uuid "c423a539-3b42-5257-b067-4f19f3c7f94c"))

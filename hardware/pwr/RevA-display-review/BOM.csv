@@ -30,6 +30,8 @@ C28,1,4.7u,村田製作所,GRM31CR71E475KA88L,Capacitor_SMD:C_1206_3216Metric,X7
 C29,1,4.7u,村田製作所,GRM31CR71E475KA88L,Capacitor_SMD:C_1206_3216Metric,X7R 25V ±10%,BQ_REGN。1206でDCバイアス低下を抑える。実効容量は計算書参照,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/murata-electronics/GRM31CR71E475KA88L/586856
 C30,1,1u,TDK,C2012X7R1H105K125AE,Capacitor_SMD:C_0805_2012Metric,X7R 50V ±10%,DISP_RC。0805、遅延用。実時定数を確認,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/tdk/C2012X7R1H105K125AE/3283657
 C31,1,1u,TDK,C2012X7R1H105K125AE,Capacitor_SMD:C_0805_2012Metric,X7R 50V ±10%,ARM_RC。0805、遅延用。実時定数を確認,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/tdk/C2012X7R1H105K125AE/3283657
+C32,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,J6ノイズ対策。起動時は温度窓の通過に注意,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
+C33,1,1n,村田製作所,GRM1885C1H102JA01D,Capacitor_SMD:C_0603_1608Metric,C0G 50V ±5%,J5 TSノイズ対策。TS判定の過渡を確認,DigiKey JP,"1,677,400",2026-12-22,https://www.digikey.jp/ja/products/detail/murata-electronics/GRM1885C1H102JA01D/586943
 C101,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,0603標準、バイパスまたはSS。C9は起動時間を実測,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
 C102,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,0603標準、バイパスまたはSS。C9は起動時間を実測,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
 C103,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,0603標準、バイパスまたはSS。C9は起動時間を実測,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
@@ -64,13 +66,24 @@ C138,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10
 C139,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,0603標準、バイパスまたはSS。C9は起動時間を実測,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
 C140,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,0603標準、バイパスまたはSS。C9は起動時間を実測,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
 C141,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,0603標準、バイパスまたはSS。C9は起動時間を実測,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
+C142,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,U132のローカルバイパス,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
+C143,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,U133のローカルバイパス,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
+C144,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,U134のローカルバイパス,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
+C145,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,U135のローカルバイパス,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
+C146,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,U136のローカルバイパス,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
+C147,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,U137のローカルバイパス,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
+C148,1,100n,TDK,C1608X7R1H104K080AA,Capacitor_SMD:C_0603_1608Metric,X7R 50V ±10%,U138のローカルバイパス,Mouser JP,"787,595",2026-12-22,https://www.mouser.jp/en/ProductDetail/TDK/C1608X7R1H104K080AA?qs=NRhsANhppD8dEJli2CDBHA%3D%3D
 D101,1,TPD2E2U06,TI,TPD2E2U06DCKR,Package_TO_SOT_SMD:SOT-323_SC-70,DCK-3,CC1/2保護,DigiKey JP,"7,466",2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/TPD2E2U06DCKR/11502208
 D102,1,SMAJ10A-HR,Littelfuse,SMAJ10A-HR,Diode_SMD:D_SMA,単方向10 V、SMA,RAW正極に帯側。9V誤給電の設計想定用。CCは別保護,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-smaj-hr-datasheet?assetguid=e64d1018-01c1-49d6-85e1-2d2c2f7526f8
+D103,1,TPD1E10B06,TI,TPD1E10B06DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,5.5 V双方向 DPY-2,NTC静電気対策。コネクタ直近、リーク再評価,DigiKey JP,未確認,2026-12-26（候補記録）,https://www.digikey.jp/en/products/detail/texas-instruments/TPD1E10B06DPYR/3197744
+D104,1,TPD1E10B06,TI,TPD1E10B06DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,5.5 V双方向 DPY-2,NTC静電気対策。コネクタ直近、リーク再評価,DigiKey JP,未確認,2026-12-26（候補記録）,https://www.digikey.jp/en/products/detail/texas-instruments/TPD1E10B06DPYR/3197744
+D105,1,1N4148W,Diodes Incorporated,1N4148W-7-F,Diode_SMD:D_SOD-123,SOD-123、1=K,要求解除後のRC放電。高温逆漏れと低温の順方向降下を実測,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.diodes.com/datasheet/download/1N4148WQ.pdf
+D106,1,1N4148W,Diodes Incorporated,1N4148W-7-F,Diode_SMD:D_SOD-123,SOD-123、1=K,要求解除後のRC放電。高温逆漏れと低温の順方向降下を実測,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.diodes.com/datasheet/download/1N4148WQ.pdf
 J1,1,B4B-XH-A,JST,B4B-XH-A,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,XH 2.50mm 上挿し 3A/250V (AWG22),相手XHP-4、1番は角ランド。配列はREADME参照,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/jst-sales-america-inc/B4B-XH-A/1651047
 J2,1,B5B-XH-A,JST,B5B-XH-A,Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,XH 2.50mm 上挿し 3A/250V (AWG22),相手XHP-5、1番は角ランド。配列はREADME参照,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/jst-sales-america-inc/B5B-XH-A/1530483
 J3,1,B14B-XH-A,JST,B14B-XH-A,Connector_JST:JST_XH_B14B-XH-A_1x14_P2.50mm_Vertical,XH 2.50mm 上挿し 3A/250V (AWG22),XHP-14。2番はCHG_ARM。旧CTRLと非互換,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/jst-sales-america-inc/B14B-XH-A/1651056
 J4,1,USB4105-GF-A,GCT,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,USB-C 16極 横挿し,上面実装 5V/3Aまで使用。シェル4点GND,DigiKey JP,"112,742",2026-12-22,https://www.digikey.jp/ja/products/detail/gct/USB4105-GF-A/11198441
-J5,1,B3B-XH-A,JST,B3B-XH-A,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,XH 2.50mm 上挿し 3A/250V (AWG22),相手XHP-3、1番は角ランド。配列はREADME参照,DigiKey JP,"142,464",2026-12-22,https://www.digikey.jp/ja/products/detail/jst-sales-america-inc/B3B-XH-A/1651046
+J5,1,B4P-VH,JST,B4P-VH,Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical,VH 3.96 mm 上挿し 4極,1 BAT+ 2 BAT− 3 TS 4 NTC戻り。J1と異種。旧3極不可,DigiKey JP,"43,930（検索キャッシュ、現数未確認）",2026-12-26（候補記録）,https://www.digikey.jp/en/products/detail/jst-sales-america-inc/B4P-VH/926549
 J6,1,B2B-XH-A,JST,B2B-XH-A,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,XH 2.50mm 上挿し 3A/250V (AWG22),相手XHP-2、1番は角ランド。配列はREADME参照,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
 L1,1,1.5uH,Coilcraft,XAL4020-152MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,1.5µH ±20% 23.6mΩ max,Isat 7.1A typ、ΔT=20Kで5.2A参考。詳細はREADME,Mouser JP,入荷待ち表示,2026-12-22,https://www.mouser.jp/ja/ProductDetail/Coilcraft/XAL4020-152MEC?qs=zCSbvcPd3pbTTY9oGElImA%3D%3D
 L2,1,1uH,Coilcraft,XAL4020-102MEC,Inductor_SMD:L_Coilcraft_XAL4020-XXX,1µH ±20%、14.6mΩ max,充電降圧用。Isat代表8.7 A、20 K上昇参考6.7 A,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xal/xal40xx/xal4020-102/
@@ -84,13 +97,13 @@ Q107,1,BSS84AK,Nexperia,"BSS84AK,215",Package_TO_SOT_SMD:SOT-23,SOT-23 1G 2S 3D,
 R1,1,412k,Yageo,RC0603FR-07412KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,OVLO上側、R2と組で計算,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-07412KL
 R2,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R3,1,768,Yageo,RC0603FR-07768RL,Resistor_SMD:R_0603_1608Metric,1% 100mW,eFuse 約2.64A代表、USB広告の制限とは別,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-07768RL
-R4,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
+R4,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,FLTn→U137。USB系の異常を停止条件に追加,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
 R5,1,374,Yageo,RC0603FR-07374RL,Resistor_SMD:R_0603_1608Metric,1% 100mW,Unknown時 約1.28 A入力,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-07374RL
 R6,1,680,Yageo,RC0603FR-07680RL,Resistor_SMD:R_0603_1608Metric,1% 100mW,電池定電流公称0.996 A,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-07680RL
 R7,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R8,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
-R9,1,44.2k,Yageo,RC0603FR-0744K2L,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-0744K2L/727241
-R10,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,U3 ST推奨6～20kΩ。ILIMのR9は変更なし,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
+R9,1,44.2k,Yageo,RC0603FR-0744K2L,Resistor_SMD:R_0603_1608Metric,1% 100mW,2.0/2.5/3.0 A。電池通常点用。電池5.5 Wの保証なし,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-0744K2L/727241
+R10,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,表示ENからSTをプルアップ。表示OFF時の電池消費を抑制,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
 R11,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R12,1,53.6k,Susumu,RG1608P-5362-B-T5,Resistor_SMD:R_0603_1608Metric,0.1% 100mW,0603、FB設定誤差を制限,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/susumu/RG1608P-5362-B-T5/1240608
 R13,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,0.1% 100mW,0603、FB設定誤差を制限,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RT0603BRD0710KL/4340589
@@ -100,16 +113,19 @@ R16,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標�
 R17,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
 R18,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,Q1ゲート未駆動時OFF,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
 R19,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,/CEをSYSへ保持、既定充電禁止,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
-R20,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,VSET 4.10V。実装抵抗検査必須,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
-R21,1,6.19k,Yageo,RC0603FR-076K19L,Resistor_SMD:R_0603_1608Metric,1% 100mW,TS上側、J5 NTCと分圧,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-076K19L
+R20,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,R23～25と組で10kΩ。単一抵抗故障対策,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
+R21,1,6.19k,Yageo,RC0603FR-076K19L,Resistor_SMD:R_0603_1608Metric,1% 100mW,J5専用10k B3977用。J6用とは交換不可,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-076K19L
 R22,0,0,Yageo,RC0603JR-070RL,Resistor_SMD:R_0603_1608Metric,0Ω、DNP,必ず未実装。HVの起動を切り離す,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603JR-070RL
+R23,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,VSET単一抵抗故障対策,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-0710KL
+R24,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,VSET単一抵抗故障対策,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-0710KL
+R25,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,VSET単一抵抗故障対策,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-0710KL
 R101,1,330k,Yageo,RC0603FR-07330KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,VBUS生電圧分圧,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-07330KL
 R102,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,VBUS生電圧分圧,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R103,1,4.7M,Yageo,RC0603FR-074M7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,VBUSヒステリシス,DigiKey JP,"3,329",2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-074M7L/727213
 R104,1,4.7k,Yageo,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,Pico要求線解放時のLOW保持。起動中の実電圧は要検証,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-074K7L/730159
 R105,1,4.7k,Yageo,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,Pico要求線解放時のLOW保持。起動中の実電圧は要検証,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-074K7L/730159
 R106,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
-R107,1,4.7k,Yageo,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,Pico要求線解放時のLOW保持。起動中の実電圧は要検証,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-074K7L/730159
+R107,1,4.7k,Yageo,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,未駆動時ADC入力LOW。U132で整形,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-074K7L/730159
 R108,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R109,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R110,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
@@ -125,13 +141,13 @@ R119,1,17.4k,Yageo,RC0603FR-0717K4L,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603
 R120,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
 R121,1,6.34k,Yageo,RC0603FR-076K34L,Resistor_SMD:R_0603_1608Metric,1% 100mW,J6低温側の遮断余裕を確保、TE R/T表と実測で要確認,DigiKey US,未確認,2026-12-22,https://www.digikey.com/en/products/detail/yageo/RC0603FR-076K34L/727320
 R122,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
-R123,1,1M,Yageo,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,"620,776",2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-071ML/726844
+R123,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,ADCスイッチの漏れ感度低減,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-07100KL
 R124,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R125,1,47k,Yageo,RC0603FR-0747KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-0747KL/730200
-R126,1,1M,Yageo,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,"620,776",2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-071ML/726844
+R126,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,ADCスイッチの漏れ感度低減,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-07100KL
 R127,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R128,1,47k,Yageo,RC0603FR-0747KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-0747KL/730200
-R129,1,1M,Yageo,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,"620,776",2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-071ML/726844
+R129,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,ADCスイッチの漏れ感度低減,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-07100KL
 R130,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R131,1,47k,Yageo,RC0603FR-0747KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,0603標準。通常動作の上界28mW未満、抵抗両端最大5.25V想定,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-0747KL/730200
 R132,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,充電状態、ODプルアップ,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/yageo/RC0603FR-0710KL/729827
@@ -142,6 +158,13 @@ R136,1,4.7k,Yageo,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,充電
 R137,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,表示クロック遅延,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R138,1,100k,Yageo,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,1% 100mW,充電クロック遅延,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-07100KL/729836
 R139,1,4.7k,Yageo,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,1% 100mW,FAULT断線時LOW。HV側は未接続,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/yageo/RC0603FR-074K7L/730159
+R140,1,1k,Yageo,RC0603FR-071KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,RC放電の電流制限,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-071KL
+R141,1,1k,Yageo,RC0603FR-071KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,RC放電の電流制限,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-071KL
+R142,1,10k,Yageo,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,ADCバッファ未給電時ゲートをLOWに固定,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-0710KL
+R143,1,33k,Yageo,RC0603FR-0733KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,OV分圧上側,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-0733KL
+R144,1,56k,Yageo,RC0603FR-0756KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,OV分圧下側,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-0756KL
+R145,1,33k,Yageo,RC0603FR-0733KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,OV分圧上側,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-0733KL
+R146,1,56k,Yageo,RC0603FR-0756KL,Resistor_SMD:R_0603_1608Metric,0603 ±1% 100mW,OV分圧下側,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=RC0603FR-0756KL
 U1,1,TPS259573DSGR,TI,TPS259573DSGR,Nixi:TI_DSG0008A,OVLO、DSG8 + EP9,持続過電圧時に遮断、オートリトライ,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.ti.com/lit/ds/symlink/tps2595.pdf
 U2,1,BQ25616RTWR,TI,BQ25616RTWR,Nixi:TI_RTW0024,1S buck、RTW-24 + EP25,4.1V / 0.996A、電源経路内蔵。非J品,DigiKey JP,"5,125（検索キャッシュ。現数未確認）",2026-12-23,https://www.digikey.jp/ja/products/detail/texas-instruments/BQ25616RTWR/11615973
 U3,1,TPS2121RUXR,TI,TPS2121RUXR,Nixi:TI_RUX0012A,TI_RUX0012A,OV1/2で経路を禁止。STは診断用,DigiKey JP,"17,077",2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/TPS2121RUXR/9859001
@@ -155,7 +178,7 @@ U105,1,SN74LVC1G32,TI,SN74LVC1G32DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,CTRL_
 U106,1,SN74LVC1G11,TI,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,SOT-23-6,CTRL_3V3ロジック,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/SN74LVC1G11DBVR/637182
 U107,1,SN74LVC1G11,TI,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,SOT-23-6,CTRL_3V3ロジック,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/SN74LVC1G11DBVR/637182
 U108,1,SN74LVC1G11,TI,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,SOT-23-6,CTRL_3V3ロジック,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/SN74LVC1G11DBVR/637182
-U109,1,SN74LVC1G04,TI,SN74LVC1G04DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,CTRL_3V3ロジック,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/SN74LVC1G04DBVR/385738
+U109,1,SN74LVC1G06,TI,SN74LVC1G06DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,電池側OV2,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g06.pdf
 U110,1,TLV3012B,TI,TLV3012BIDBVR,Package_TO_SOT_SMD:SOT-23-6,SOT-23-6,電圧・温度判定,DigiKey JP,666,2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/TLV3012BIDBVR/19236305
 U111,1,TLV3012B,TI,TLV3012BIDBVR,Package_TO_SOT_SMD:SOT-23-6,SOT-23-6,電圧・温度判定,DigiKey JP,666,2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/TLV3012BIDBVR/19236305
 U112,1,TLV3012B,TI,TLV3012BIDBVR,Package_TO_SOT_SMD:SOT-23-6,SOT-23-6,電圧・温度判定,DigiKey JP,666,2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/TLV3012BIDBVR/19236305
@@ -168,7 +191,7 @@ U118,1,SN74LVC1G17,TI,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,許�
 U119,1,SN74LVC1G17,TI,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,許可信号、3.3V,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf
 U120,1,TLV3012B,TI,TLV3012BIDBVR,Package_TO_SOT_SMD:SOT-23-6,SOT-23-6,電圧・温度判定,DigiKey JP,666,2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/TLV3012BIDBVR/19236305
 U121,1,SN74LVC1G14,TI,SN74LVC1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,許可信号、3.3V,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g14.pdf
-U122,1,SN74LVC1G14,TI,SN74LVC1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,許可信号、3.3V,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g14.pdf
+U122,1,SN74LVC1G06,TI,SN74LVC1G06DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,USB側OV1,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g06.pdf
 U123,1,SN74LVC1G17,TI,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,許可信号、3.3V,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf
 U124,1,SN74LVC1G14,TI,SN74LVC1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,許可信号、3.3V,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g14.pdf
 U125,1,SN74LVC1G11,TI,SN74LVC1G11DBVR,Package_TO_SOT_SMD:SOT-23-6,SOT-23-6,CTRL_3V3ロジック,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/ja/products/detail/texas-instruments/SN74LVC1G11DBVR/637182
@@ -178,16 +201,24 @@ U128,1,SN74LVC1G17,TI,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,許�
 U129,1,SN74LVC1G17,TI,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,許可信号、3.3V,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf
 U130,1,SN74LVC1G17,TI,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,許可信号、3.3V,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf
 U131,1,SN74LVC1G17,TI,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,許可信号、3.3V,DigiKey JP（照会先候補）,未確認,2026-12-23（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf
+U132,1,SN74LVC1G17,TI,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,ADC整形,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf
+U133,1,SN74LVC1G175,TI,SN74LVC1G175DBVR,Package_TO_SOT_SMD:SOT-23-6,SOT-23-6,表示要求エッジ記憶,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g175.pdf
+U134,1,SN74LVC1G175,TI,SN74LVC1G175DBVR,Package_TO_SOT_SMD:SOT-23-6,SOT-23-6,充電要求エッジ記憶,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g175.pdf
+U135,1,SN74LVC1G08,TI,SN74LVC1G08DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,表示許可,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
+U136,1,SN74LVC1G08,TI,SN74LVC1G08DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,充電許可,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
+U137,1,SN74LVC1G17,TI,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,FLT整形,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf
+U138,1,SN74LVC1G08,TI,SN74LVC1G08DBVR,Package_TO_SOT_SMD:SOT-23-5,SOT-23-5,USB健全判定,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf
 J1 mate,2,ハウジング,JST,XHP-4,外付,XH 上挿し,両端分。J5/J6はPWR側のみ,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/jst-sales-america-inc/XHP-4/683353
 J2 mate,2,ハウジング,JST,XHP-5,外付,XH 上挿し,両端分。J5/J6はPWR側のみ,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/jst-sales-america-inc/XHP-5/1125486
 J3 mate,2,ハウジング,JST,XHP-14,外付,XH 上挿し,両端分。J5/J6はPWR側のみ,DigiKey JP,830,2026-12-22,https://www.digikey.jp/ja/products/detail/jst-sales-america-inc/XHP-14/1651011
-J5 mate,1,ハウジング,JST,XHP-3,外付,XH 上挿し,両端分。J5/J6はPWR側のみ,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/jst-sales-america-inc/XHP-3/1651017
+J5 mate,1,ハウジング,JST,VHR-4N,外付,VH 4極,J5専用。電池とTSは独立配線,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=VHR-4N
 J6 mate,1,ハウジング,JST,XHP-2,外付,XH 上挿し,両端分。J5/J6はPWR側のみ,DigiKey JP,"221,938",2026-12-22,https://www.digikey.jp/ja/products/detail/jst-sales-america-inc/XHP-2/555485
-W1,51,圧着端子,JST,SXH-001T-P0.6,外付,AWG22–28、適合被覆径確認,2×(4+5+14)+3+2。J5.2共通リターンは線上で分岐,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/jst-sales-america-inc/SXH-001T-P0-6/26213075
+W3,4,圧着端子,JST,SVH-21T-P1.1,外付,VH用 AWG22候補,J5専用。センサの細いリードは絶縁中継、圧着範囲と被覆径確認,DigiKey JP（照会先候補）,未確認,2026-12-26（候補記録）,https://www.digikey.jp/ja/products/result?keywords=SVH-21T-P1.1
+W1,48,圧着端子,JST,SXH-001T-P0.6,外付,AWG22–28、適合被覆径確認,J1/2/3各両端・J6基板側。J5には使用しない,DigiKey JP,在庫切れ表示,2026-12-22,https://www.digikey.jp/ja/products/detail/jst-sales-america-inc/SXH-001T-P0-6/26213075
 W2,1,USB C-C,ELECOM,U2C-CC05NBK2,外付,0.5m 3A,5V限定、両向き,エレコム,未確認,2026-12-22,https://www.elecom.co.jp/products/U2C-CC05NBK2.html
 BAT1,1,保護付き21700,Keeppower,P2150R,外付,5000mAh 4.2V 15A、充電10～45°C,2本組商品から1本。保護閾値・実寸要確認,ユタカパワーバッテリー,未確認,2026-12-22,https://item.rakuten.co.jp/yutaka-battery/21700_p2170r_5000mah_2/
 BH1,1,絶縁ホルダー案,PROJECT-NIXIDORO,H21700-R1,外付,社内仮番、設計寸法未確定,保護付き長尺セル用。保持力・接触抵抗・電流定格未確認,自作候補,未確認,対象外,
 BH1.1,1,正極固定,Keystone,5240,外付,C形用接点の転用候補,セル外周短絡・ばねストローク・定格未確認,DigiKey JP,"16,527（検索一覧）",2026-12-22,https://www.digikey.jp/en/products/detail/keystone-electronics/5240/2137853
 BH1.2,1,負極ばね,Keystone,5241,外付,C形用接点の転用候補,セル外周短絡・ばねストローク・定格未確認,DigiKey JP,未確認,2026-12-22,https://www.digikey.jp/en/products/detail/keystone-electronics/5241/2137854
-J5.3 NTC,1,温度プローブ,TE,GA10K3435STM010,外付,10kΩ ±1% B25/85 3435K,セルに別々に熱結合、実R/T・剥離時挙動未確認,DigiKey JP,880（検索一覧）,2026-12-22,https://www.digikey.jp/en/products/detail/te-connectivity-measurement-specialties/GA10K3435STM010/9842004
-J6.1 NTC,1,温度プローブ,TE,GA10K3435STM010,外付,10kΩ ±1% B25/85 3435K,セルに別々に熱結合、実R/T・剥離時挙動未確認,DigiKey JP,880（検索一覧）,2026-12-22,https://www.digikey.jp/en/products/detail/te-connectivity-measurement-specialties/GA10K3435STM010/9842004
+J5.3 NTC,1,充電TS専用NTC,Vishay,NTCLE203E3103FB0,外付,10kΩ ±1% B25/85 3977K ±0.75%,リードとビードを電気絶縁、セルに熱結合。J5.3-4間専用。要実装評価,DigiKey JP,未確認,2026-12-26（候補記録）,https://www.digikey.jp/en/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE203E3103FB0/769409
+J6.1 NTC,1,温度プローブ,TE,GA10K3435STM010,外付,10kΩ ±1% B25/85 3435K,J6独立温度窓のみ。J5と別特性。個別に熱結合する,DigiKey JP,880（検索一覧）,2026-12-22,https://www.digikey.jp/en/products/detail/te-connectivity-measurement-specialties/GA10K3435STM010/9842004
