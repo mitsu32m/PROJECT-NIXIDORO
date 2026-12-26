@@ -1,0 +1,220 @@
+(kicad_symbol_lib(version 20241209)(generator "kicad_symbol_editor")
+(symbol "TPS259573DSGR"(pin_names(offset 1))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 18.240000000000002 0)(effects(font(size 1.27 1.27))))(property "Value" "TPS259573DSGR"(at 0 -18.240000000000002 0)(effects(font(size 1.27 1.27))))(symbol "TPS259573DSGR_1_1" (rectangle(start -15.24 15.24)(end 15.24 -15.24)(stroke(width .254)(type default))(fill(type background)))(pin passive line (at -20.320 10.160 0)(length 5.08)(name "IN"(effects(font(size 1.27 1.27))))(number "3"(effects(font(size 1.1 1.1)))))(pin passive line (at -20.320 5.080 0)(length 5.08)(name "IN"(effects(font(size 1.27 1.27))))(number "4"(effects(font(size 1.1 1.1)))))(pin passive line (at -20.320 0.000 0)(length 5.08)(name "ENn/OVLO"(effects(font(size 1.27 1.27))))(number "2"(effects(font(size 1.1 1.1)))))(pin passive line (at -20.320 -5.080 0)(length 5.08)(name "ILM"(effects(font(size 1.27 1.27))))(number "7"(effects(font(size 1.1 1.1)))))(pin passive line (at -20.320 -10.160 0)(length 5.08)(name "DVDT"(effects(font(size 1.27 1.27))))(number "1"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 10.160 180)(length 5.08)(name "OUT"(effects(font(size 1.27 1.27))))(number "5"(effects(font(size 1.1 1.1)))))(pin open_collector line (at 20.320 5.080 180)(length 5.08)(name "FLTn"(effects(font(size 1.27 1.27))))(number "6"(effects(font(size 1.1 1.1)))))(pin power_in line (at 20.320 0.000 180)(length 5.08)(name "GND"(effects(font(size 1.27 1.27))))(number "8"(effects(font(size 1.1 1.1)))))(pin power_in line (at 20.320 -5.080 180)(length 5.08)(name "EP"(effects(font(size 1.27 1.27))))(number "9"(effects(font(size 1.1 1.1)))))))
+(symbol "BQ25616RTWR"(pin_names(offset 1))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 38.56 0)(effects(font(size 1.27 1.27))))(property "Value" "BQ25616RTWR"(at 0 -38.56 0)(effects(font(size 1.27 1.27))))(symbol "BQ25616RTWR_1_1" (rectangle(start -17.78 35.56)(end 17.78 -35.56)(stroke(width .254)(type default))(fill(type background)))(pin passive line (at -22.860 30.480 0)(length 5.08)(name "VBUS"(effects(font(size 1.27 1.27))))(number "24"(effects(font(size 1.1 1.1)))))(pin passive line (at -22.860 25.400 0)(length 5.08)(name "VAC"(effects(font(size 1.27 1.27))))(number "1"(effects(font(size 1.1 1.1)))))(pin passive line (at -22.860 20.320 0)(length 5.08)(name "ACDRV"(effects(font(size 1.27 1.27))))(number "2"(effects(font(size 1.1 1.1)))))(pin passive line (at -22.860 15.240 0)(length 5.08)(name "D+"(effects(font(size 1.27 1.27))))(number "3"(effects(font(size 1.1 1.1)))))(pin passive line (at -22.860 10.160 0)(length 5.08)(name "D-"(effects(font(size 1.27 1.27))))(number "4"(effects(font(size 1.1 1.1)))))(pin passive line (at -22.860 5.080 0)(length 5.08)(name "OTG"(effects(font(size 1.27 1.27))))(number "6"(effects(font(size 1.1 1.1)))))(pin input line (at -22.860 0.000 0)(length 5.08)(name "CEn"(effects(font(size 1.27 1.27))))(number "9"(effects(font(size 1.1 1.1)))))(pin passive line (at -22.860 -5.080 0)(length 5.08)(name "ILIM"(effects(font(size 1.27 1.27))))(number "8"(effects(font(size 1.1 1.1)))))(pin passive line (at -22.860 -10.160 0)(length 5.08)(name "ICHG"(effects(font(size 1.27 1.27))))(number "10"(effects(font(size 1.1 1.1)))))(pin passive line (at -22.860 -15.240 0)(length 5.08)(name "VSET"(effects(font(size 1.27 1.27))))(number "12"(effects(font(size 1.1 1.1)))))(pin power_in line (at -22.860 -20.320 0)(length 5.08)(name "GND"(effects(font(size 1.27 1.27))))(number "17"(effects(font(size 1.1 1.1)))))(pin power_in line (at -22.860 -25.400 0)(length 5.08)(name "GND"(effects(font(size 1.27 1.27))))(number "18"(effects(font(size 1.1 1.1)))))(pin power_in line (at -22.860 -30.480 0)(length 5.08)(name "EP"(effects(font(size 1.27 1.27))))(number "25"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 30.480 180)(length 5.08)(name "SW"(effects(font(size 1.27 1.27))))(number "20"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 25.400 180)(length 5.08)(name "SW"(effects(font(size 1.27 1.27))))(number "19"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 20.320 180)(length 5.08)(name "BTST"(effects(font(size 1.27 1.27))))(number "21"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 15.240 180)(length 5.08)(name "SYS"(effects(font(size 1.27 1.27))))(number "15"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 10.160 180)(length 5.08)(name "SYS"(effects(font(size 1.27 1.27))))(number "16"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 5.080 180)(length 5.08)(name "BAT"(effects(font(size 1.27 1.27))))(number "13"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 0.000 180)(length 5.08)(name "BAT"(effects(font(size 1.27 1.27))))(number "14"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 -5.080 180)(length 5.08)(name "TS"(effects(font(size 1.27 1.27))))(number "11"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 -10.160 180)(length 5.08)(name "REGN"(effects(font(size 1.27 1.27))))(number "22"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 -15.240 180)(length 5.08)(name "PMID"(effects(font(size 1.27 1.27))))(number "23"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 -20.320 180)(length 5.08)(name "STATn"(effects(font(size 1.27 1.27))))(number "5"(effects(font(size 1.1 1.1)))))(pin passive line (at 22.860 -25.400 180)(length 5.08)(name "PGn"(effects(font(size 1.27 1.27))))(number "7"(effects(font(size 1.1 1.1)))))))
+(symbol "TPS2121RUXR"(pin_names(offset 1))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 20.78 0)(effects(font(size 1.27 1.27))))(property "Value" "TPS2121RUXR"(at 0 -20.78 0)(effects(font(size 1.27 1.27))))(symbol "TPS2121RUXR_1_1" (rectangle(start -15.24 17.78)(end 15.24 -17.78)(stroke(width .254)(type default))(fill(type background)))(pin passive line (at -20.320 12.700 0)(length 5.08)(name "IN1"(effects(font(size 1.27 1.27))))(number "7"(effects(font(size 1.1 1.1)))))(pin passive line (at -20.320 7.620 0)(length 5.08)(name "IN2"(effects(font(size 1.27 1.27))))(number "2"(effects(font(size 1.1 1.1)))))(pin input line (at -20.320 2.540 0)(length 5.08)(name "PR1"(effects(font(size 1.27 1.27))))(number "6"(effects(font(size 1.1 1.1)))))(pin input line (at -20.320 -2.540 0)(length 5.08)(name "CP2"(effects(font(size 1.27 1.27))))(number "3"(effects(font(size 1.1 1.1)))))(pin input line (at -20.320 -7.620 0)(length 5.08)(name "OV1"(effects(font(size 1.27 1.27))))(number "5"(effects(font(size 1.1 1.1)))))(pin input line (at -20.320 -12.700 0)(length 5.08)(name "OV2"(effects(font(size 1.27 1.27))))(number "4"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 12.700 180)(length 5.08)(name "OUT"(effects(font(size 1.27 1.27))))(number "1"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 7.620 180)(length 5.08)(name "OUT"(effects(font(size 1.27 1.27))))(number "8"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 2.540 180)(length 5.08)(name "ST"(effects(font(size 1.27 1.27))))(number "9"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 -2.540 180)(length 5.08)(name "ILIM"(effects(font(size 1.27 1.27))))(number "10"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 -7.620 180)(length 5.08)(name "SS"(effects(font(size 1.27 1.27))))(number "11"(effects(font(size 1.1 1.1)))))(pin power_in line (at 20.320 -12.700 180)(length 5.08)(name "GND"(effects(font(size 1.27 1.27))))(number "12"(effects(font(size 1.1 1.1)))))))
+(symbol "TPS63070RNMR"(pin_names(offset 1))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 25.86 0)(effects(font(size 1.27 1.27))))(property "Value" "TPS63070RNMR"(at 0 -25.86 0)(effects(font(size 1.27 1.27))))(symbol "TPS63070RNMR_1_1" (rectangle(start -15.24 22.86)(end 15.24 -22.86)(stroke(width .254)(type default))(fill(type background)))(pin passive line (at -20.320 17.780 0)(length 5.08)(name "VIN"(effects(font(size 1.27 1.27))))(number "12"(effects(font(size 1.1 1.1)))))(pin passive line (at -20.320 12.700 0)(length 5.08)(name "VIN"(effects(font(size 1.27 1.27))))(number "13"(effects(font(size 1.1 1.1)))))(pin input line (at -20.320 7.620 0)(length 5.08)(name "EN"(effects(font(size 1.27 1.27))))(number "14"(effects(font(size 1.1 1.1)))))(pin input line (at -20.320 2.540 0)(length 5.08)(name "PS/SYNC"(effects(font(size 1.27 1.27))))(number "1"(effects(font(size 1.1 1.1)))))(pin input line (at -20.320 -2.540 0)(length 5.08)(name "VSEL"(effects(font(size 1.27 1.27))))(number "15"(effects(font(size 1.1 1.1)))))(pin passive line (at -20.320 -7.620 0)(length 5.08)(name "VAUX"(effects(font(size 1.27 1.27))))(number "3"(effects(font(size 1.1 1.1)))))(pin power_in line (at -20.320 -12.700 0)(length 5.08)(name "GND"(effects(font(size 1.27 1.27))))(number "4"(effects(font(size 1.1 1.1)))))(pin power_in line (at -20.320 -17.780 0)(length 5.08)(name "PGND"(effects(font(size 1.27 1.27))))(number "10"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 17.780 180)(length 5.08)(name "VOUT"(effects(font(size 1.27 1.27))))(number "7"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 12.700 180)(length 5.08)(name "VOUT"(effects(font(size 1.27 1.27))))(number "8"(effects(font(size 1.1 1.1)))))(pin input line (at 20.320 7.620 180)(length 5.08)(name "FB"(effects(font(size 1.27 1.27))))(number "5"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 2.540 180)(length 5.08)(name "FB2"(effects(font(size 1.27 1.27))))(number "6"(effects(font(size 1.1 1.1)))))(pin open_collector line (at 20.320 -2.540 180)(length 5.08)(name "PG"(effects(font(size 1.27 1.27))))(number "2"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 -7.620 180)(length 5.08)(name "L1"(effects(font(size 1.27 1.27))))(number "11"(effects(font(size 1.1 1.1)))))(pin passive line (at 20.320 -12.700 180)(length 5.08)(name "L2"(effects(font(size 1.27 1.27))))(number "9"(effects(font(size 1.1 1.1)))))))
+(symbol "TLV3012B"(pin_names(offset 1))(in_bom yes)(on_board yes)(property "Reference" "U"(at 0 13.16 0)(effects(font(size 1.27 1.27))))(property "Value" "TLV3012B"(at 0 -13.16 0)(effects(font(size 1.27 1.27))))(symbol "TLV3012B_1_1" (rectangle(start -11.43 10.16)(end 11.43 -10.16)(stroke(width .254)(type default))(fill(type background)))(pin input line (at -16.510 5.080 0)(length 5.08)(name "IN+"(effects(font(size 1.27 1.27))))(number "3"(effects(font(size 1.1 1.1)))))(pin input line (at -16.510 0.000 0)(length 5.08)(name "IN-"(effects(font(size 1.27 1.27))))(number "4"(effects(font(size 1.1 1.1)))))(pin power_in line (at -16.510 -5.080 0)(length 5.08)(name "V-"(effects(font(size 1.27 1.27))))(number "2"(effects(font(size 1.1 1.1)))))(pin output line (at 16.510 5.080 180)(length 5.08)(name "OUT"(effects(font(size 1.27 1.27))))(number "1"(effects(font(size 1.1 1.1)))))(pin output line (at 16.510 0.000 180)(length 5.08)(name "REF"(effects(font(size 1.27 1.27))))(number "5"(effects(font(size 1.1 1.1)))))(pin power_in line (at 16.510 -5.080 180)(length 5.08)(name "V+"(effects(font(size 1.27 1.27))))(number "6"(effects(font(size 1.1 1.1)))))))
+(symbol "74LVC1G06_DBV"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74LVC1G06_DBV"
+			(at 2.54 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single NOT Gate, Open Drain, Low-Voltage CMOS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Single Gate NOT LVC CMOS Open Drain"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT* SG-*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "74LVC1G06_DBV_0_1"
+			(polyline
+				(pts
+					(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 -1.27) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy -3.81 0) (xy -2.54 -1.27) (xy -1.27 0) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "74LVC1G06_DBV_1_1"
+			(pin no_connect line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(hide yes)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+(pin input line
+				(at -15.24 0 0)
+				(length 7.62)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -10.16 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector inverted
+				(at 12.7 0 180)
+				(length 7.62)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 10.16 270)
+				(length 5.08)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
